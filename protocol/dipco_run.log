@@ -1,0 +1,60 @@
+nohup: ignoring input
+<MODEL_INSTALL_PATH>:43: UserWarning: Module 'speechbrain.pretrained' was deprecated, redirecting to 'speechbrain.inference'. Please update your script. This is a change from SpeechBrain 1.0. See: https://github.com/speechbrain/speechbrain/releases/tag/v1.0.0
+  from speechbrain.pretrained import (
+Overriding with parsed config.
+Loaded configuration: {'model': {'path': 'diarizen.models.eend.model_wavlm_conformer.Model', 'args': {'wavlm_src': 'wavlm_base_s80_md', 'wavlm_layer_num': 13, 'wavlm_feat_dim': 768, 'attention_in': 256, 'ffn_hidden': 1024, 'num_head': 4, 'num_layer': 4, 'dropout': 0.1, 'chunk_size': 16, 'use_posi': False, 'output_activate_function': False, 'selected_channel': 0}}, 'inference': {'args': {'seg_duration': 16, 'segmentation_step': 0.2, 'batch_size': 32, 'apply_median_filtering': True}}, 'clustering': {'args': {'method': 'VBxClustering', 'min_speakers': 1, 'max_speakers': 20, 'ahc_criterion': 'distance', 'ahc_threshold': 0.6, 'Fa': 0.07, 'Fb': 0.8, 'lda_dim': 128, 'max_iters': 20}}}
+<MODEL_INSTALL_PATH>:367: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt_loaded = torch.load(checkpoint, map_location=torch.device('cpu'))
+self.embedding: <MODEL_INSTALL_PATH>
+<MODEL_INSTALL_PATH>:104: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at ../aten/src/ATen/native/ReduceOps.cpp:1808.)
+  std = sequences.std(dim=-1, correction=1)
+S01 sparse 0 27.312 886 GPU 0 %, 400 MiB
+S01 o40 0 37.892 1241 GPU 0 %, 5762 MiB
+S01 u40 0 37.96 1241 GPU 0 %, 6698 MiB
+S01 dense 0 54.132 1770 GPU 0 %, 6698 MiB
+S01 o40 1 38.045 1241 GPU 0 %, 6698 MiB
+S01 u40 1 38.075 1241 GPU 0 %, 6698 MiB
+S01 dense 1 53.5 1770 GPU 0 %, 6698 MiB
+S01 sparse 1 27.476 886 GPU 0 %, 6698 MiB
+S01 u40 2 38.257 1241 GPU 0 %, 6698 MiB
+S01 dense 2 54.324 1770 GPU 0 %, 6698 MiB
+S01 sparse 2 27.293 886 GPU 0 %, 6698 MiB
+S01 o40 2 37.915 1241 GPU 0 %, 6698 MiB
+S06 o40 0 15.992 523 GPU 0 %, 6698 MiB
+S06 u40 0 15.898 523 GPU 0 %, 6698 MiB
+S06 dense 0 22.617 744 GPU 0 %, 6698 MiB
+S06 sparse 0 11.454 373 GPU 0 %, 6698 MiB
+S06 u40 1 15.997 523 GPU 0 %, 6698 MiB
+S06 dense 1 22.57 744 GPU 0 %, 6698 MiB
+S06 sparse 1 11.442 373 GPU 0 %, 6698 MiB
+S06 o40 1 15.993 523 GPU 0 %, 6698 MiB
+S06 dense 2 22.442 744 GPU 0 %, 6698 MiB
+S06 sparse 2 11.493 373 GPU 0 %, 6698 MiB
+S06 o40 2 15.774 523 GPU 0 %, 6698 MiB
+S06 u40 2 15.812 523 GPU 0 %, 6698 MiB
+S07 u40 0 20.898 685 GPU 0 %, 6698 MiB
+S07 dense 0 29.365 976 GPU 0 %, 6698 MiB
+S07 sparse 0 14.977 489 GPU 0 %, 6698 MiB
+S07 o40 0 20.872 685 GPU 0 %, 6698 MiB
+S07 dense 1 29.74 976 GPU 0 %, 6698 MiB
+S07 sparse 1 15.046 489 GPU 0 %, 6698 MiB
+S07 o40 1 21.22 685 GPU 0 %, 6698 MiB
+S07 u40 1 21.436 685 GPU 0 %, 6698 MiB
+S07 dense 2 29.68 976 GPU 0 %, 6698 MiB
+S07 u40 2 21.035 685 GPU 0 %, 6698 MiB
+S07 o40 2 20.987 685 GPU 0 %, 6698 MiB
+S07 sparse 2 15.132 489 GPU 0 %, 6698 MiB
+S08 dense 0 17.898 585 GPU 0 %, 6698 MiB
+S08 sparse 0 9.045 293 GPU 0 %, 6698 MiB
+S08 o40 0 13.307 411 GPU 0 %, 6700 MiB
+S08 u40 0 12.622 411 GPU 0 %, 6700 MiB
+S08 dense 1 17.853 585 GPU 0 %, 6700 MiB
+S08 u40 1 12.653 411 GPU 0 %, 6700 MiB
+S08 o40 1 12.618 411 GPU 0 %, 6700 MiB
+S08 sparse 1 9.102 293 GPU 0 %, 6700 MiB
+S08 sparse 2 9.061 293 GPU 0 %, 6700 MiB
+S08 dense 2 18.198 585 GPU 0 %, 6700 MiB
+S08 u40 2 12.636 411 GPU 0 %, 6700 MiB
+S08 o40 2 12.604 411 GPU 0 %, 6700 MiB
+SUMMARY {"dense": {"der": 36.77224327857199, "jer": 43.57644135901023, "rtf": 0.018906788255609503, "seconds": 124.28022757545114, "windows": 4075}, "o40": {"der": 37.18893567266804, "jer": 46.870252290014136, "rtf": 0.013313158692716312, "seconds": 87.51155244931579, "windows": 2860}, "sparse": {"der": 38.29530271878687, "jer": 48.96261395107372, "rtf": 0.009564885768584983, "seconds": 62.87298318371177, "windows": 2041}, "u40": {"der": 36.91747735438805, "jer": 46.86517094832627, "rtf": 0.013333242727502746, "seconds": 87.6435710862279, "windows": 2860}}
+COMPLETE <REMOTE_ROOT>/autodl-tmp/dipco_eval_20261201/results

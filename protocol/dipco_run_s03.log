@@ -1,0 +1,24 @@
+nohup: ignoring input
+<MODEL_INSTALL_PATH>:43: UserWarning: Module 'speechbrain.pretrained' was deprecated, redirecting to 'speechbrain.inference'. Please update your script. This is a change from SpeechBrain 1.0. See: https://github.com/speechbrain/speechbrain/releases/tag/v1.0.0
+  from speechbrain.pretrained import (
+Overriding with parsed config.
+Loaded configuration: {'model': {'path': 'diarizen.models.eend.model_wavlm_conformer.Model', 'args': {'wavlm_src': 'wavlm_base_s80_md', 'wavlm_layer_num': 13, 'wavlm_feat_dim': 768, 'attention_in': 256, 'ffn_hidden': 1024, 'num_head': 4, 'num_layer': 4, 'dropout': 0.1, 'chunk_size': 16, 'use_posi': False, 'output_activate_function': False, 'selected_channel': 0}}, 'inference': {'args': {'seg_duration': 16, 'segmentation_step': 0.2, 'batch_size': 32, 'apply_median_filtering': True}}, 'clustering': {'args': {'method': 'VBxClustering', 'min_speakers': 1, 'max_speakers': 20, 'ahc_criterion': 'distance', 'ahc_threshold': 0.6, 'Fa': 0.07, 'Fb': 0.8, 'lda_dim': 128, 'max_iters': 20}}}
+<MODEL_INSTALL_PATH>:367: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt_loaded = torch.load(checkpoint, map_location=torch.device('cpu'))
+self.embedding: <MODEL_INSTALL_PATH>
+<MODEL_INSTALL_PATH>:104: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at ../aten/src/ATen/native/ReduceOps.cpp:1808.)
+  std = sequences.std(dim=-1, correction=1)
+S03 o40 0 37.269 1218 GPU 0 %, 400 MiB
+S03 u40 0 36.664 1218 GPU 0 %, 5766 MiB
+S03 dense 0 53.051 1739 GPU 0 %, 5766 MiB
+S03 sparse 0 26.421 870 GPU 0 %, 5766 MiB
+S03 u40 1 37.054 1218 GPU 0 %, 5766 MiB
+S03 dense 1 52.984 1739 GPU 0 %, 5766 MiB
+S03 sparse 1 26.821 870 GPU 0 %, 5766 MiB
+S03 o40 1 36.755 1218 GPU 0 %, 5766 MiB
+S03 dense 2 52.999 1739 GPU 0 %, 5766 MiB
+S03 sparse 2 26.493 870 GPU 0 %, 5766 MiB
+S03 o40 2 37.208 1218 GPU 0 %, 5766 MiB
+S03 u40 2 37.393 1218 GPU 0 %, 5766 MiB
+SUMMARY {"dense": {"der": 35.824135532113, "jer": 42.86746164883113, "rtf": 0.018919661892635126, "seconds": 177.27900565229356, "windows": 5814}, "o40": {"der": 36.085871424758324, "jer": 45.48965440343672, "rtf": 0.013310411332730166, "seconds": 124.71980203874409, "windows": 4078}, "sparse": {"der": 36.846043115103136, "jer": 47.19850103952239, "rtf": 0.009537359337809834, "seconds": 89.36595112271607, "windows": 2911}, "u40": {"der": 35.75811963194202, "jer": 45.35658752414656, "rtf": 0.013307994004710747, "seconds": 124.69715144857764, "windows": 4078}}
+COMPLETE <REMOTE_ROOT>/autodl-tmp/dipco_eval_20261201/results

@@ -1,0 +1,678 @@
+{
+  "o40": {
+    "der": 14.468752708250502,
+    "jer": 19.238445686490806,
+    "seconds": 494.4358938969672,
+    "rtf": 0.014206791442229656,
+    "mae": 0.1111111111111111,
+    "missing_speakers": 0,
+    "excess_speakers": 2,
+    "windows": 15146,
+    "embeddings": 60584,
+    "stable": 18,
+    "meetings": [
+      {
+        "uri": "IS1008a",
+        "group": "IS1008",
+        "der": 8.090984389933029,
+        "jer": 9.121648786694248,
+        "count_error": 0,
+        "windows": 408,
+        "embeddings": 1632,
+        "stable_rttm": true,
+        "seconds": 13.34440931584686,
+        "stage_medians": {
+          "audio": 0.1481447508558631,
+          "selection": 0.00031302962452173233,
+          "segmentation": 3.909093498252332,
+          "embedding": 8.599363676272333,
+          "cluster_reconstruct": 0.6359725166112185
+        }
+      },
+      {
+        "uri": "IS1008b",
+        "group": "IS1008",
+        "der": 11.726752703174038,
+        "jer": 11.464353507552449,
+        "count_error": 1,
+        "windows": 769,
+        "embeddings": 3076,
+        "stable_rttm": true,
+        "seconds": 24.966666592285037,
+        "stage_medians": {
+          "audio": 0.28478378988802433,
+          "selection": 0.0003301994875073433,
+          "segmentation": 7.315826566889882,
+          "embedding": 16.23823252785951,
+          "cluster_reconstruct": 1.0471383025869727
+        }
+      },
+      {
+        "uri": "IS1008c",
+        "group": "IS1008",
+        "der": 9.186072760759371,
+        "jer": 11.769516704666382,
+        "count_error": 0,
+        "windows": 672,
+        "embeddings": 2688,
+        "stable_rttm": true,
+        "seconds": 21.756415395066142,
+        "stage_medians": {
+          "audio": 0.24870560131967068,
+          "selection": 0.0003000721335411072,
+          "segmentation": 6.410862097516656,
+          "embedding": 14.134644165635109,
+          "cluster_reconstruct": 1.040152259171009
+        }
+      },
+      {
+        "uri": "IS1008d",
+        "group": "IS1008",
+        "der": 10.954909708630153,
+        "jer": 12.931540634036054,
+        "count_error": 0,
+        "windows": 643,
+        "embeddings": 2572,
+        "stable_rttm": true,
+        "seconds": 20.889706255868077,
+        "stage_medians": {
+          "audio": 0.23588859010487795,
+          "selection": 0.0002930052578449249,
+          "segmentation": 6.126514310017228,
+          "embedding": 13.501042517833412,
+          "cluster_reconstruct": 0.9982592910528183
+        }
+      },
+      {
+        "uri": "ES2011a",
+        "group": "ES2011",
+        "der": 21.607769002856188,
+        "jer": 42.61254823132556,
+        "count_error": 0,
+        "windows": 483,
+        "embeddings": 1932,
+        "stable_rttm": true,
+        "seconds": 15.839446350000799,
+        "stage_medians": {
+          "audio": 0.14819795731455088,
+          "selection": 0.0002940865233540535,
+          "segmentation": 4.57349971216172,
+          "embedding": 10.114761258475482,
+          "cluster_reconstruct": 0.8753626327961683
+        }
+      },
+      {
+        "uri": "ES2011b",
+        "group": "ES2011",
+        "der": 13.612616643012206,
+        "jer": 16.665994128228423,
+        "count_error": 1,
+        "windows": 688,
+        "embeddings": 2752,
+        "stable_rttm": true,
+        "seconds": 22.255276579409838,
+        "stage_medians": {
+          "audio": 0.25074035953730345,
+          "selection": 0.00031037814915180206,
+          "segmentation": 6.59968304540962,
+          "embedding": 14.353076049126685,
+          "cluster_reconstruct": 1.0772087322548032
+        }
+      },
+      {
+        "uri": "ES2011c",
+        "group": "ES2011",
+        "der": 16.97739170601502,
+        "jer": 19.945930520994708,
+        "count_error": 0,
+        "windows": 703,
+        "embeddings": 2812,
+        "stable_rttm": true,
+        "seconds": 23.06842045672238,
+        "stage_medians": {
+          "audio": 0.25853397604078054,
+          "selection": 0.0003067636862397194,
+          "segmentation": 6.709996340796351,
+          "embedding": 14.9178482638672,
+          "cluster_reconstruct": 1.1999684292823076
+        }
+      },
+      {
+        "uri": "ES2011d",
+        "group": "ES2011",
+        "der": 20.27955958612885,
+        "jer": 24.440215555789653,
+        "count_error": 0,
+        "windows": 863,
+        "embeddings": 3452,
+        "stable_rttm": true,
+        "seconds": 28.350761972367764,
+        "stage_medians": {
+          "audio": 0.3165922090411186,
+          "selection": 0.0003397185355424881,
+          "segmentation": 8.16886896174401,
+          "embedding": 18.18374660052359,
+          "cluster_reconstruct": 1.6936010075733066
+        }
+      },
+      {
+        "uri": "TS3004a",
+        "group": "TS3004",
+        "der": 21.413251094309548,
+        "jer": 29.327868214340498,
+        "count_error": 0,
+        "windows": 584,
+        "embeddings": 2336,
+        "stable_rttm": true,
+        "seconds": 19.3235189858824,
+        "stage_medians": {
+          "audio": 0.21330122090876102,
+          "selection": 0.00029422715306282043,
+          "segmentation": 5.571199220605195,
+          "embedding": 12.329950704239309,
+          "cluster_reconstruct": 1.1739690247923136
+        }
+      },
+      {
+        "uri": "TS3004b",
+        "group": "TS3004",
+        "der": 10.132874521941487,
+        "jer": 11.94521822565583,
+        "count_error": 0,
+        "windows": 978,
+        "embeddings": 3912,
+        "stable_rttm": true,
+        "seconds": 31.928491107188165,
+        "stage_medians": {
+          "audio": 0.3564325664192438,
+          "selection": 0.00032171234488487244,
+          "segmentation": 9.343519893474877,
+          "embedding": 20.527758239768445,
+          "cluster_reconstruct": 1.6938073793426156
+        }
+      },
+      {
+        "uri": "TS3004c",
+        "group": "TS3004",
+        "der": 12.126809274867227,
+        "jer": 14.770023368265282,
+        "count_error": 0,
+        "windows": 1295,
+        "embeddings": 5180,
+        "stable_rttm": true,
+        "seconds": 41.72589243669063,
+        "stage_medians": {
+          "audio": 0.47037680819630623,
+          "selection": 0.00037663616240024567,
+          "segmentation": 12.363260147161782,
+          "embedding": 26.8809896633029,
+          "cluster_reconstruct": 2.010928482748568
+        }
+      },
+      {
+        "uri": "TS3004d",
+        "group": "TS3004",
+        "der": 18.8674489887761,
+        "jer": 21.216084352202483,
+        "count_error": 0,
+        "windows": 1199,
+        "embeddings": 4796,
+        "stable_rttm": true,
+        "seconds": 40.04062613658607,
+        "stage_medians": {
+          "audio": 0.4390384145081043,
+          "selection": 0.0003839908167719841,
+          "segmentation": 11.475327357649803,
+          "embedding": 25.33849493972957,
+          "cluster_reconstruct": 2.853110434487462
+        }
+      },
+      {
+        "uri": "IB4001",
+        "group": "IB",
+        "der": 14.806516020663818,
+        "jer": 23.022632434133765,
+        "count_error": 0,
+        "windows": 775,
+        "embeddings": 3100,
+        "stable_rttm": true,
+        "seconds": 25.624640559777617,
+        "stage_medians": {
+          "audio": 0.2823350615799427,
+          "selection": 0.00032449793070554733,
+          "segmentation": 7.37684965133667,
+          "embedding": 16.37085361778736,
+          "cluster_reconstruct": 1.5602497411891818
+        }
+      },
+      {
+        "uri": "IB4002",
+        "group": "IB",
+        "der": 25.7068593075946,
+        "jer": 28.857663609803456,
+        "count_error": 0,
+        "windows": 819,
+        "embeddings": 3276,
+        "stable_rttm": true,
+        "seconds": 26.83879571966827,
+        "stage_medians": {
+          "audio": 0.29785310570150614,
+          "selection": 0.0003472110256552696,
+          "segmentation": 7.790914394892752,
+          "embedding": 17.171922268345952,
+          "cluster_reconstruct": 1.5550482533872128
+        }
+      },
+      {
+        "uri": "IB4003",
+        "group": "IB",
+        "der": 9.34312016739598,
+        "jer": 15.465178838373062,
+        "count_error": 0,
+        "windows": 881,
+        "embeddings": 3524,
+        "stable_rttm": true,
+        "seconds": 28.60240924078971,
+        "stage_medians": {
+          "audio": 0.32004766166210175,
+          "selection": 0.0002913502976298332,
+          "segmentation": 8.42182158306241,
+          "embedding": 18.532085088081658,
+          "cluster_reconstruct": 1.320557503029704
+        }
+      },
+      {
+        "uri": "IB4004",
+        "group": "IB",
+        "der": 12.20456534144921,
+        "jer": 19.41567336464104,
+        "count_error": 0,
+        "windows": 1042,
+        "embeddings": 4168,
+        "stable_rttm": true,
+        "seconds": 33.96868479344994,
+        "stage_medians": {
+          "audio": 0.3795310901477933,
+          "selection": 0.00034570880234241486,
+          "segmentation": 9.909368214197457,
+          "embedding": 21.900013172067702,
+          "cluster_reconstruct": 1.7412927439436316
+        }
+      },
+      {
+        "uri": "IB4010",
+        "group": "IB",
+        "der": 14.888486830659748,
+        "jer": 17.793161980906127,
+        "count_error": 0,
+        "windows": 1291,
+        "embeddings": 5164,
+        "stable_rttm": true,
+        "seconds": 41.70844448171556,
+        "stage_medians": {
+          "audio": 0.4694821545854211,
+          "selection": 0.000363972969353199,
+          "segmentation": 12.375542695634067,
+          "embedding": 26.899752595461905,
+          "cluster_reconstruct": 2.0527557702735066
+        }
+      },
+      {
+        "uri": "IB4011",
+        "group": "IB",
+        "der": 13.628809878230392,
+        "jer": 15.526769899225403,
+        "count_error": 0,
+        "windows": 1053,
+        "embeddings": 4212,
+        "stable_rttm": true,
+        "seconds": 34.203287517651916,
+        "stage_medians": {
+          "audio": 0.382895820774138,
+          "selection": 0.0003483640030026436,
+          "segmentation": 10.002259305678308,
+          "embedding": 22.100522334687412,
+          "cluster_reconstruct": 1.7025246359407902
+        }
+      }
+    ]
+  },
+  "u40": {
+    "der": 14.166889400070895,
+    "jer": 18.81790305088072,
+    "seconds": 496.3103890456259,
+    "rtf": 0.01426065193651249,
+    "mae": 0.1111111111111111,
+    "missing_speakers": 0,
+    "excess_speakers": 2,
+    "windows": 15146,
+    "embeddings": 60584,
+    "stable": 18,
+    "meetings": [
+      {
+        "uri": "IS1008a",
+        "group": "IS1008",
+        "der": 8.089964956992633,
+        "jer": 9.780457920399387,
+        "count_error": 0,
+        "windows": 408,
+        "embeddings": 1632,
+        "stable_rttm": true,
+        "seconds": 13.327310494147241,
+        "stage_medians": {
+          "audio": 0.14977872371673584,
+          "selection": 0.00037691928446292877,
+          "segmentation": 3.9489986216649413,
+          "embedding": 8.580009733326733,
+          "cluster_reconstruct": 0.6668122764676809
+        }
+      },
+      {
+        "uri": "IS1008b",
+        "group": "IS1008",
+        "der": 11.48001395186593,
+        "jer": 11.076072609047369,
+        "count_error": 1,
+        "windows": 769,
+        "embeddings": 3076,
+        "stable_rttm": true,
+        "seconds": 24.681380256079137,
+        "stage_medians": {
+          "audio": 0.28146224934607744,
+          "selection": 0.0003356942906975746,
+          "segmentation": 7.307811858132482,
+          "embedding": 16.007467495277524,
+          "cluster_reconstruct": 1.0962435016408563
+        }
+      },
+      {
+        "uri": "IS1008c",
+        "group": "IS1008",
+        "der": 9.356060470332674,
+        "jer": 12.253876632499852,
+        "count_error": 0,
+        "windows": 672,
+        "embeddings": 2688,
+        "stable_rttm": true,
+        "seconds": 21.81166835874319,
+        "stage_medians": {
+          "audio": 0.24629552476108074,
+          "selection": 0.0002960888668894768,
+          "segmentation": 6.384889758192003,
+          "embedding": 14.089943528175354,
+          "cluster_reconstruct": 1.0086134383454919
+        }
+      },
+      {
+        "uri": "IS1008d",
+        "group": "IS1008",
+        "der": 10.883710624469186,
+        "jer": 12.750466157837437,
+        "count_error": 0,
+        "windows": 643,
+        "embeddings": 2572,
+        "stable_rttm": true,
+        "seconds": 21.11818095948547,
+        "stage_medians": {
+          "audio": 0.23589682020246983,
+          "selection": 0.0003209933638572693,
+          "segmentation": 6.155491966754198,
+          "embedding": 13.807702175341547,
+          "cluster_reconstruct": 1.0117612518370152
+        }
+      },
+      {
+        "uri": "ES2011a",
+        "group": "ES2011",
+        "der": 21.16973344843751,
+        "jer": 42.42322826108022,
+        "count_error": 0,
+        "windows": 483,
+        "embeddings": 1932,
+        "stable_rttm": true,
+        "seconds": 15.851780900731683,
+        "stage_medians": {
+          "audio": 0.17529430333524942,
+          "selection": 0.0002697175368666649,
+          "segmentation": 4.641729282215238,
+          "embedding": 10.143148281611502,
+          "cluster_reconstruct": 0.8463527308776975
+        }
+      },
+      {
+        "uri": "ES2011b",
+        "group": "ES2011",
+        "der": 13.884606550520315,
+        "jer": 17.073686154750312,
+        "count_error": 0,
+        "windows": 688,
+        "embeddings": 2752,
+        "stable_rttm": true,
+        "seconds": 22.30499631445855,
+        "stage_medians": {
+          "audio": 0.2500870982185006,
+          "selection": 0.0002895984798669815,
+          "segmentation": 6.590949404984713,
+          "embedding": 14.308784114196897,
+          "cluster_reconstruct": 1.083301955834031
+        }
+      },
+      {
+        "uri": "ES2011c",
+        "group": "ES2011",
+        "der": 16.893348388421284,
+        "jer": 19.887844913845363,
+        "count_error": 0,
+        "windows": 703,
+        "embeddings": 2812,
+        "stable_rttm": true,
+        "seconds": 22.82107961177826,
+        "stage_medians": {
+          "audio": 0.25803087651729584,
+          "selection": 0.000298893079161644,
+          "segmentation": 6.650255369953811,
+          "embedding": 14.758381352759898,
+          "cluster_reconstruct": 1.1578716654330492
+        }
+      },
+      {
+        "uri": "ES2011d",
+        "group": "ES2011",
+        "der": 19.42134237754659,
+        "jer": 23.087958713120475,
+        "count_error": 0,
+        "windows": 863,
+        "embeddings": 3452,
+        "stable_rttm": true,
+        "seconds": 28.54260221403092,
+        "stage_medians": {
+          "audio": 0.3168381080031395,
+          "selection": 0.00031358562409877777,
+          "segmentation": 8.230879102833569,
+          "embedding": 18.314473821781576,
+          "cluster_reconstruct": 1.7360240761190653
+        }
+      },
+      {
+        "uri": "TS3004a",
+        "group": "TS3004",
+        "der": 20.68294866693206,
+        "jer": 28.449106028860715,
+        "count_error": 0,
+        "windows": 584,
+        "embeddings": 2336,
+        "stable_rttm": true,
+        "seconds": 19.31901620514691,
+        "stage_medians": {
+          "audio": 0.21308851148933172,
+          "selection": 0.0002946816384792328,
+          "segmentation": 5.555806942284107,
+          "embedding": 12.275940269231796,
+          "cluster_reconstruct": 1.2784996097907424
+        }
+      },
+      {
+        "uri": "TS3004b",
+        "group": "TS3004",
+        "der": 10.292866293258827,
+        "jer": 12.163902805937957,
+        "count_error": 0,
+        "windows": 978,
+        "embeddings": 3912,
+        "stable_rttm": true,
+        "seconds": 32.11455221194774,
+        "stage_medians": {
+          "audio": 0.3562098927795887,
+          "selection": 0.00031310878694057465,
+          "segmentation": 9.35070085246116,
+          "embedding": 20.726982762105763,
+          "cluster_reconstruct": 1.6844534566625953
+        }
+      },
+      {
+        "uri": "TS3004c",
+        "group": "TS3004",
+        "der": 11.414701803050937,
+        "jer": 13.601145249157371,
+        "count_error": 0,
+        "windows": 1295,
+        "embeddings": 5180,
+        "stable_rttm": true,
+        "seconds": 42.07346802763641,
+        "stage_medians": {
+          "audio": 0.4732119310647249,
+          "selection": 0.00037288106977939606,
+          "segmentation": 12.332975217141211,
+          "embedding": 27.222469954751432,
+          "cluster_reconstruct": 2.0493273409083486
+        }
+      },
+      {
+        "uri": "TS3004d",
+        "group": "TS3004",
+        "der": 18.661461713749386,
+        "jer": 21.043768893069856,
+        "count_error": 0,
+        "windows": 1199,
+        "embeddings": 4796,
+        "stable_rttm": true,
+        "seconds": 40.24419906269759,
+        "stage_medians": {
+          "audio": 0.44000909198075533,
+          "selection": 0.0003321506083011627,
+          "segmentation": 11.46900587901473,
+          "embedding": 24.74437450710684,
+          "cluster_reconstruct": 3.3843224039301276
+        }
+      },
+      {
+        "uri": "IB4001",
+        "group": "IB",
+        "der": 14.529965454948934,
+        "jer": 22.07234345197817,
+        "count_error": 0,
+        "windows": 775,
+        "embeddings": 3100,
+        "stable_rttm": true,
+        "seconds": 25.519663890823722,
+        "stage_medians": {
+          "audio": 0.2837555669248104,
+          "selection": 0.00031981244683265686,
+          "segmentation": 7.369610859081149,
+          "embedding": 16.35489420220256,
+          "cluster_reconstruct": 1.5152238234877586
+        }
+      },
+      {
+        "uri": "IB4002",
+        "group": "IB",
+        "der": 25.656989750459612,
+        "jer": 27.24419671398986,
+        "count_error": 1,
+        "windows": 819,
+        "embeddings": 3276,
+        "stable_rttm": true,
+        "seconds": 27.302192549221218,
+        "stage_medians": {
+          "audio": 0.2988363327458501,
+          "selection": 0.0003229063004255295,
+          "segmentation": 7.796557759866118,
+          "embedding": 17.09739147219807,
+          "cluster_reconstruct": 1.9813933977857232
+        }
+      },
+      {
+        "uri": "IB4003",
+        "group": "IB",
+        "der": 9.30141276161567,
+        "jer": 15.134038853985723,
+        "count_error": 0,
+        "windows": 881,
+        "embeddings": 3524,
+        "stable_rttm": true,
+        "seconds": 28.692618848755956,
+        "stage_medians": {
+          "audio": 0.3230341849848628,
+          "selection": 0.0003435704857110977,
+          "segmentation": 8.405101395212114,
+          "embedding": 18.58964465186,
+          "cluster_reconstruct": 1.397919732145965
+        }
+      },
+      {
+        "uri": "IB4004",
+        "group": "IB",
+        "der": 11.826821381015472,
+        "jer": 19.038045794298696,
+        "count_error": 0,
+        "windows": 1042,
+        "embeddings": 4168,
+        "stable_rttm": true,
+        "seconds": 34.3145659789443,
+        "stage_medians": {
+          "audio": 0.38236402440816164,
+          "selection": 0.0003480333834886551,
+          "segmentation": 9.952722124755383,
+          "embedding": 22.23002520482987,
+          "cluster_reconstruct": 1.7192264180630445
+        }
+      },
+      {
+        "uri": "IB4010",
+        "group": "IB",
+        "der": 14.131917975903624,
+        "jer": 16.716853209350464,
+        "count_error": 0,
+        "windows": 1291,
+        "embeddings": 5164,
+        "stable_rttm": true,
+        "seconds": 42.111499599181116,
+        "stage_medians": {
+          "audio": 0.46956447046250105,
+          "selection": 0.00034744199365377426,
+          "segmentation": 12.348827338777483,
+          "embedding": 27.295021102763712,
+          "cluster_reconstruct": 1.9892285522073507
+        }
+      },
+      {
+        "uri": "IB4011",
+        "group": "IB",
+        "der": 13.077795944264132,
+        "jer": 14.925262552643687,
+        "count_error": 0,
+        "windows": 1053,
+        "embeddings": 4212,
+        "stable_rttm": true,
+        "seconds": 34.15961356181651,
+        "stage_medians": {
+          "audio": 0.3871882585808635,
+          "selection": 0.00032568909227848053,
+          "segmentation": 9.985514567233622,
+          "embedding": 22.11509360279888,
+          "cluster_reconstruct": 1.6628704508766532
+        }
+      }
+    ]
+  }
+}

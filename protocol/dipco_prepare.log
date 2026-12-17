@@ -1,0 +1,7 @@
+nohup: ignoring input
+downloads complete
+S01 duration 2845.219 utterances 903 speakers ['P01', 'P02', 'P03', 'P04'] group S01
+S06 duration 1203.969 utterances 462 speakers ['P21', 'P22', 'P23', 'P24'] group P21-P24
+S07 duration 1575.25 utterances 581 speakers ['P21', 'P22', 'P23', 'P24'] group P21-P24
+S08 duration 948.875 utterances 332 speakers ['P25', 'P26', 'P27', 'P28'] group S08
+manifest <REMOTE_ROOT>/autodl-tmp/dipco_eval_20261201/manifest.json

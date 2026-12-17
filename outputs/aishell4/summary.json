@@ -1,0 +1,1498 @@
+{
+  "sparse": {
+    "der": 11.253476514981976,
+    "jer": 20.976238981451186,
+    "seconds": 430.98827070370317,
+    "rtf": 0.009407945597449577,
+    "mae": 0.45,
+    "missing_speakers": 6,
+    "excess_speakers": 1,
+    "windows": 14247,
+    "embeddings": 56988,
+    "stable": 20,
+    "meetings": [
+      {
+        "uri": "L_R003S01C02",
+        "group": "L_R003",
+        "der": 14.962244287117924,
+        "jer": 32.51668102037409,
+        "count_error": -1,
+        "windows": 735,
+        "embeddings": 2940,
+        "stable_rttm": true,
+        "seconds": 22.454939032904804,
+        "stage_medians": {
+          "audio": 0.18416520114988089,
+          "selection": 0.00032256171107292175,
+          "segmentation": 6.271837757900357,
+          "embedding": 15.490627851802856,
+          "cluster_reconstruct": 0.528468778822571
+        }
+      },
+      {
+        "uri": "L_R003S02C02",
+        "group": "L_R003",
+        "der": 12.734196551914206,
+        "jer": 29.52775847744312,
+        "count_error": -1,
+        "windows": 699,
+        "embeddings": 2796,
+        "stable_rttm": true,
+        "seconds": 21.171978808939457,
+        "stage_medians": {
+          "audio": 0.1445818617939949,
+          "selection": 0.00031450623646378517,
+          "segmentation": 5.957990000024438,
+          "embedding": 14.57910169661045,
+          "cluster_reconstruct": 0.48261147318407893
+        }
+      },
+      {
+        "uri": "L_R003S03C02",
+        "group": "L_R003",
+        "der": 15.755623572924963,
+        "jer": 34.55263765804923,
+        "count_error": -1,
+        "windows": 705,
+        "embeddings": 2820,
+        "stable_rttm": true,
+        "seconds": 21.37323192320764,
+        "stage_medians": {
+          "audio": 0.1341574164107442,
+          "selection": 0.00030496763065457344,
+          "segmentation": 6.0271145068109035,
+          "embedding": 14.724261920899153,
+          "cluster_reconstruct": 0.4970176531933248
+        }
+      },
+      {
+        "uri": "L_R003S04C02",
+        "group": "L_R003",
+        "der": 11.254130898188768,
+        "jer": 15.665574018392878,
+        "count_error": 0,
+        "windows": 723,
+        "embeddings": 2892,
+        "stable_rttm": true,
+        "seconds": 21.95989498263225,
+        "stage_medians": {
+          "audio": 0.14417252782732248,
+          "selection": 0.0003279861994087696,
+          "segmentation": 6.129436498042196,
+          "embedding": 15.106558903120458,
+          "cluster_reconstruct": 0.5024757483042777
+        }
+      },
+      {
+        "uri": "L_R004S01C01",
+        "group": "L_R004",
+        "der": 11.122558284593222,
+        "jer": 29.350416595275615,
+        "count_error": -1,
+        "windows": 683,
+        "embeddings": 2732,
+        "stable_rttm": true,
+        "seconds": 20.70665402431041,
+        "stage_medians": {
+          "audio": 0.12327335309237242,
+          "selection": 0.0003104419447481632,
+          "segmentation": 5.789097190834582,
+          "embedding": 14.293174869846553,
+          "cluster_reconstruct": 0.5217403611168265
+        }
+      },
+      {
+        "uri": "L_R004S02C01",
+        "group": "L_R004",
+        "der": 12.51928153828329,
+        "jer": 42.58762208808457,
+        "count_error": -2,
+        "windows": 692,
+        "embeddings": 2768,
+        "stable_rttm": true,
+        "seconds": 21.105896478053182,
+        "stage_medians": {
+          "audio": 0.1286341669037938,
+          "selection": 0.00031215837225317955,
+          "segmentation": 5.891611630097032,
+          "embedding": 14.53389301802963,
+          "cluster_reconstruct": 0.5318484110757709
+        }
+      },
+      {
+        "uri": "L_R004S03C01",
+        "group": "L_R004",
+        "der": 12.260862557371787,
+        "jer": 39.396267048869966,
+        "count_error": -2,
+        "windows": 693,
+        "embeddings": 2772,
+        "stable_rttm": true,
+        "seconds": 21.07934469403699,
+        "stage_medians": {
+          "audio": 0.1299697607755661,
+          "selection": 0.0003274860791862011,
+          "segmentation": 5.901240032631904,
+          "embedding": 14.510083132889122,
+          "cluster_reconstruct": 0.5294847590848804
+        }
+      },
+      {
+        "uri": "L_R004S06C01",
+        "group": "L_R004",
+        "der": 3.343150829580587,
+        "jer": 3.6410315348639664,
+        "count_error": 0,
+        "windows": 687,
+        "embeddings": 2748,
+        "stable_rttm": true,
+        "seconds": 20.856132353190333,
+        "stage_medians": {
+          "audio": 0.14285816019400954,
+          "selection": 0.00028041983023285866,
+          "segmentation": 5.8486023670993745,
+          "embedding": 14.39573583798483,
+          "cluster_reconstruct": 0.4721066323108971
+        }
+      },
+      {
+        "uri": "M_R003S01C01",
+        "group": "M_R003",
+        "der": 10.562447535177677,
+        "jer": 14.840401838775538,
+        "count_error": 0,
+        "windows": 710,
+        "embeddings": 2840,
+        "stable_rttm": true,
+        "seconds": 21.523716256022453,
+        "stage_medians": {
+          "audio": 0.13244731072336435,
+          "selection": 0.00037927133962512016,
+          "segmentation": 6.069655359722674,
+          "embedding": 14.827951925806701,
+          "cluster_reconstruct": 0.4934767480008304
+        }
+      },
+      {
+        "uri": "M_R003S02C01",
+        "group": "M_R003",
+        "der": 9.433957818642154,
+        "jer": 17.597558241923284,
+        "count_error": 0,
+        "windows": 722,
+        "embeddings": 2888,
+        "stable_rttm": true,
+        "seconds": 21.880037181079388,
+        "stage_medians": {
+          "audio": 0.14710012916475534,
+          "selection": 0.00031045079231262207,
+          "segmentation": 6.145717731676996,
+          "embedding": 15.05570877995342,
+          "cluster_reconstruct": 0.5434671412222087
+        }
+      },
+      {
+        "uri": "M_R003S04C01",
+        "group": "M_R003",
+        "der": 18.41947235241009,
+        "jer": 24.02492117067725,
+        "count_error": 0,
+        "windows": 702,
+        "embeddings": 2808,
+        "stable_rttm": true,
+        "seconds": 21.316935194656253,
+        "stage_medians": {
+          "audio": 0.15491335513070226,
+          "selection": 0.0003165970556437969,
+          "segmentation": 5.9757832321338356,
+          "embedding": 14.651183913927525,
+          "cluster_reconstruct": 0.5406985157169402
+        }
+      },
+      {
+        "uri": "M_R003S05C01",
+        "group": "M_R003",
+        "der": 16.019800291071952,
+        "jer": 19.05276928396823,
+        "count_error": 0,
+        "windows": 728,
+        "embeddings": 2912,
+        "stable_rttm": true,
+        "seconds": 22.133430912159383,
+        "stage_medians": {
+          "audio": 0.1641971617937088,
+          "selection": 0.00035513704642653465,
+          "segmentation": 6.28661142103374,
+          "embedding": 15.146605505142361,
+          "cluster_reconstruct": 0.5896944371052086
+        }
+      },
+      {
+        "uri": "S_R003S01C01",
+        "group": "S_R003",
+        "der": 11.251769793121651,
+        "jer": 15.828750197035285,
+        "count_error": 0,
+        "windows": 690,
+        "embeddings": 2760,
+        "stable_rttm": true,
+        "seconds": 20.809318352956325,
+        "stage_medians": {
+          "audio": 0.1355931949801743,
+          "selection": 0.00031895097345113754,
+          "segmentation": 5.842603529337794,
+          "embedding": 14.385871152859181,
+          "cluster_reconstruct": 0.42545599304139614
+        }
+      },
+      {
+        "uri": "S_R003S02C01",
+        "group": "S_R003",
+        "der": 11.465796885029924,
+        "jer": 13.742376177890616,
+        "count_error": 0,
+        "windows": 734,
+        "embeddings": 2936,
+        "stable_rttm": true,
+        "seconds": 22.20520315086469,
+        "stage_medians": {
+          "audio": 0.12938187085092068,
+          "selection": 0.00030258018523454666,
+          "segmentation": 6.239116084761918,
+          "embedding": 15.27596288640052,
+          "cluster_reconstruct": 0.4547114227898419
+        }
+      },
+      {
+        "uri": "S_R003S03C01",
+        "group": "S_R003",
+        "der": 10.802029313747171,
+        "jer": 12.01329129692024,
+        "count_error": 0,
+        "windows": 709,
+        "embeddings": 2836,
+        "stable_rttm": true,
+        "seconds": 21.339649711269885,
+        "stage_medians": {
+          "audio": 0.13912047864869237,
+          "selection": 0.00028163008391857147,
+          "segmentation": 5.984413503203541,
+          "embedding": 14.743691399693489,
+          "cluster_reconstruct": 0.44240422919392586
+        }
+      },
+      {
+        "uri": "S_R003S04C01",
+        "group": "S_R003",
+        "der": 13.934802226257847,
+        "jer": 24.051146279091217,
+        "count_error": 0,
+        "windows": 745,
+        "embeddings": 2980,
+        "stable_rttm": true,
+        "seconds": 22.364344178698957,
+        "stage_medians": {
+          "audio": 0.1293461499735713,
+          "selection": 0.0003073839470744133,
+          "segmentation": 6.265402053948492,
+          "embedding": 15.443209298886359,
+          "cluster_reconstruct": 0.5136726647615433
+        }
+      },
+      {
+        "uri": "S_R004S01C01",
+        "group": "S_R004",
+        "der": 9.106197761838558,
+        "jer": 11.657428936960308,
+        "count_error": 0,
+        "windows": 730,
+        "embeddings": 2920,
+        "stable_rttm": true,
+        "seconds": 21.929644467309117,
+        "stage_medians": {
+          "audio": 0.13383799279108644,
+          "selection": 0.00031559495255351067,
+          "segmentation": 6.173004125710577,
+          "embedding": 15.16311172163114,
+          "cluster_reconstruct": 0.45057529024779797
+        }
+      },
+      {
+        "uri": "S_R004S02C01",
+        "group": "S_R004",
+        "der": 6.964047563009201,
+        "jer": 10.756616515570915,
+        "count_error": 0,
+        "windows": 721,
+        "embeddings": 2884,
+        "stable_rttm": true,
+        "seconds": 21.675203597638756,
+        "stage_medians": {
+          "audio": 0.1353410230949521,
+          "selection": 0.00030337413772940636,
+          "segmentation": 6.096147500909865,
+          "embedding": 15.00623517530039,
+          "cluster_reconstruct": 0.43403411330655217
+        }
+      },
+      {
+        "uri": "S_R004S03C01",
+        "group": "S_R004",
+        "der": 5.177021213660129,
+        "jer": 5.297233334608887,
+        "count_error": 1,
+        "windows": 724,
+        "embeddings": 2896,
+        "stable_rttm": true,
+        "seconds": 21.683367766905576,
+        "stage_medians": {
+          "audio": 0.1448918618261814,
+          "selection": 0.0003002556040883064,
+          "segmentation": 6.108819546177983,
+          "embedding": 15.004019543994218,
+          "cluster_reconstruct": 0.4301868649199605
+        }
+      },
+      {
+        "uri": "S_R004S04C01",
+        "group": "S_R004",
+        "der": 6.046863455144347,
+        "jer": 7.002467406133969,
+        "count_error": 0,
+        "windows": 715,
+        "embeddings": 2860,
+        "stable_rttm": true,
+        "seconds": 21.419347636867315,
+        "stage_medians": {
+          "audio": 0.1272898819297552,
+          "selection": 0.00029414892196655273,
+          "segmentation": 6.016408079769462,
+          "embedding": 14.847951673902571,
+          "cluster_reconstruct": 0.43227297300472856
+        }
+      }
+    ]
+  },
+  "o40": {
+    "der": 10.947641095444112,
+    "jer": 19.036810462257392,
+    "seconds": 600.8135223290883,
+    "rtf": 0.013115022650280103,
+    "mae": 0.4,
+    "missing_speakers": 4,
+    "excess_speakers": 2,
+    "windows": 19952,
+    "embeddings": 79808,
+    "stable": 20,
+    "meetings": [
+      {
+        "uri": "L_R003S01C02",
+        "group": "L_R003",
+        "der": 14.745048374371756,
+        "jer": 32.62528793675492,
+        "count_error": -1,
+        "windows": 1029,
+        "embeddings": 4116,
+        "stable_rttm": true,
+        "seconds": 31.665069058071822,
+        "stage_medians": {
+          "audio": 0.18361716903746128,
+          "selection": 0.00032250210642814636,
+          "segmentation": 8.74864503229037,
+          "embedding": 22.057830549310893,
+          "cluster_reconstruct": 0.6444500898942351
+        }
+      },
+      {
+        "uri": "L_R003S02C02",
+        "group": "L_R003",
+        "der": 12.676929917255425,
+        "jer": 29.647596200073394,
+        "count_error": -1,
+        "windows": 979,
+        "embeddings": 3916,
+        "stable_rttm": true,
+        "seconds": 29.660559660755098,
+        "stage_medians": {
+          "audio": 0.1558858109638095,
+          "selection": 0.00032031815499067307,
+          "segmentation": 8.46910554729402,
+          "embedding": 20.455472082830966,
+          "cluster_reconstruct": 0.5797552787698805
+        }
+      },
+      {
+        "uri": "L_R003S03C02",
+        "group": "L_R003",
+        "der": 14.23669943568795,
+        "jer": 19.587603875823547,
+        "count_error": 0,
+        "windows": 987,
+        "embeddings": 3948,
+        "stable_rttm": true,
+        "seconds": 29.6223376840353,
+        "stage_medians": {
+          "audio": 0.12787872087210417,
+          "selection": 0.0002793213352560997,
+          "segmentation": 8.347311303950846,
+          "embedding": 20.53695741062984,
+          "cluster_reconstruct": 0.6049695890396833
+        }
+      },
+      {
+        "uri": "L_R003S04C02",
+        "group": "L_R003",
+        "der": 11.155316403712932,
+        "jer": 13.812248556769413,
+        "count_error": 1,
+        "windows": 1013,
+        "embeddings": 4052,
+        "stable_rttm": true,
+        "seconds": 30.49629210308194,
+        "stage_medians": {
+          "audio": 0.1380441510118544,
+          "selection": 0.0003176559694111347,
+          "segmentation": 8.614100005943328,
+          "embedding": 21.138962170109153,
+          "cluster_reconstruct": 0.6157119111157954
+        }
+      },
+      {
+        "uri": "L_R004S01C01",
+        "group": "L_R004",
+        "der": 6.499465776804116,
+        "jer": 12.19981213486893,
+        "count_error": 0,
+        "windows": 957,
+        "embeddings": 3828,
+        "stable_rttm": true,
+        "seconds": 28.96556236082688,
+        "stage_medians": {
+          "audio": 0.12998223304748535,
+          "selection": 0.00032065389677882195,
+          "segmentation": 8.18619240494445,
+          "embedding": 20.04217447899282,
+          "cluster_reconstruct": 0.6068925899453461
+        }
+      },
+      {
+        "uri": "L_R004S02C01",
+        "group": "L_R004",
+        "der": 12.65052140145862,
+        "jer": 42.58017642599179,
+        "count_error": -2,
+        "windows": 969,
+        "embeddings": 3876,
+        "stable_rttm": true,
+        "seconds": 29.351498981006444,
+        "stage_medians": {
+          "audio": 0.1285777180455625,
+          "selection": 0.0003054752014577389,
+          "segmentation": 8.285149022936821,
+          "embedding": 20.269298501778394,
+          "cluster_reconstruct": 0.6735822232440114
+        }
+      },
+      {
+        "uri": "L_R004S03C01",
+        "group": "L_R004",
+        "der": 12.2930683981968,
+        "jer": 39.43270351562104,
+        "count_error": -2,
+        "windows": 971,
+        "embeddings": 3884,
+        "stable_rttm": true,
+        "seconds": 29.441891299095005,
+        "stage_medians": {
+          "audio": 0.1324117719195783,
+          "selection": 0.0003299349918961525,
+          "segmentation": 8.282201678026468,
+          "embedding": 20.332404633052647,
+          "cluster_reconstruct": 0.6919814432039857
+        }
+      },
+      {
+        "uri": "L_R004S06C01",
+        "group": "L_R004",
+        "der": 3.3257168794479717,
+        "jer": 3.579577365997524,
+        "count_error": 0,
+        "windows": 962,
+        "embeddings": 3848,
+        "stable_rttm": true,
+        "seconds": 29.002626129891723,
+        "stage_medians": {
+          "audio": 0.12885996978729963,
+          "selection": 0.00032566720619797707,
+          "segmentation": 8.209764887113124,
+          "embedding": 20.156970703974366,
+          "cluster_reconstruct": 0.521070103161037
+        }
+      },
+      {
+        "uri": "M_R003S01C01",
+        "group": "M_R003",
+        "der": 10.5027067695795,
+        "jer": 14.521186827611517,
+        "count_error": 0,
+        "windows": 994,
+        "embeddings": 3976,
+        "stable_rttm": true,
+        "seconds": 30.05203315615654,
+        "stage_medians": {
+          "audio": 0.15408002212643623,
+          "selection": 0.00030677905306220055,
+          "segmentation": 8.490656460169703,
+          "embedding": 20.77006044285372,
+          "cluster_reconstruct": 0.5718773412518203
+        }
+      },
+      {
+        "uri": "M_R003S02C01",
+        "group": "M_R003",
+        "der": 9.435666005396474,
+        "jer": 17.085511193482592,
+        "count_error": 0,
+        "windows": 1011,
+        "embeddings": 4044,
+        "stable_rttm": true,
+        "seconds": 30.489805286284536,
+        "stage_medians": {
+          "audio": 0.13572103204205632,
+          "selection": 0.0003233230672776699,
+          "segmentation": 8.598736073821783,
+          "embedding": 21.086360284127295,
+          "cluster_reconstruct": 0.6569708371534944
+        }
+      },
+      {
+        "uri": "M_R003S04C01",
+        "group": "M_R003",
+        "der": 18.391143785486253,
+        "jer": 23.593327844108217,
+        "count_error": 0,
+        "windows": 983,
+        "embeddings": 3932,
+        "stable_rttm": true,
+        "seconds": 29.639500162098557,
+        "stage_medians": {
+          "audio": 0.13212608080357313,
+          "selection": 0.00029147788882255554,
+          "segmentation": 8.350996137131006,
+          "embedding": 20.473832388874143,
+          "cluster_reconstruct": 0.6707923212088645
+        }
+      },
+      {
+        "uri": "M_R003S05C01",
+        "group": "M_R003",
+        "der": 15.965761592927707,
+        "jer": 18.77502002627174,
+        "count_error": 0,
+        "windows": 1020,
+        "embeddings": 4080,
+        "stable_rttm": true,
+        "seconds": 30.974278923124075,
+        "stage_medians": {
+          "audio": 0.1469035712070763,
+          "selection": 0.00029746396467089653,
+          "segmentation": 8.6288967221044,
+          "embedding": 21.2172668161802,
+          "cluster_reconstruct": 0.7537197060883045
+        }
+      },
+      {
+        "uri": "S_R003S01C01",
+        "group": "S_R003",
+        "der": 11.304931142846486,
+        "jer": 15.894200232414851,
+        "count_error": 0,
+        "windows": 966,
+        "embeddings": 3864,
+        "stable_rttm": true,
+        "seconds": 28.963397399988025,
+        "stage_medians": {
+          "audio": 0.1278523188084364,
+          "selection": 0.0003165551461279392,
+          "segmentation": 8.172598958946764,
+          "embedding": 20.137774474918842,
+          "cluster_reconstruct": 0.5259382841177285
+        }
+      },
+      {
+        "uri": "S_R003S02C01",
+        "group": "S_R003",
+        "der": 11.38869393340257,
+        "jer": 13.693256640374557,
+        "count_error": 0,
+        "windows": 1028,
+        "embeddings": 4112,
+        "stable_rttm": true,
+        "seconds": 30.810342664364725,
+        "stage_medians": {
+          "audio": 0.12898135418072343,
+          "selection": 0.0003175348974764347,
+          "segmentation": 8.705111663788557,
+          "embedding": 21.42870667297393,
+          "cluster_reconstruct": 0.5581973101943731
+        }
+      },
+      {
+        "uri": "S_R003S03C01",
+        "group": "S_R003",
+        "der": 10.782745097130132,
+        "jer": 11.984863202160142,
+        "count_error": 0,
+        "windows": 993,
+        "embeddings": 3972,
+        "stable_rttm": true,
+        "seconds": 29.714586469810456,
+        "stage_medians": {
+          "audio": 0.133811482694,
+          "selection": 0.0003145742230117321,
+          "segmentation": 8.40651376079768,
+          "embedding": 20.646658214274794,
+          "cluster_reconstruct": 0.527288437820971
+        }
+      },
+      {
+        "uri": "S_R003S04C01",
+        "group": "S_R003",
+        "der": 14.130892913565402,
+        "jer": 24.884832057608534,
+        "count_error": 0,
+        "windows": 1043,
+        "embeddings": 4172,
+        "stable_rttm": true,
+        "seconds": 31.168987767305225,
+        "stage_medians": {
+          "audio": 0.1394533240236342,
+          "selection": 0.00029067136347293854,
+          "segmentation": 8.787486177869141,
+          "embedding": 21.65438094176352,
+          "cluster_reconstruct": 0.5907549760304391
+        }
+      },
+      {
+        "uri": "S_R004S01C01",
+        "group": "S_R004",
+        "der": 9.095083020835384,
+        "jer": 11.482399162882812,
+        "count_error": 0,
+        "windows": 1022,
+        "embeddings": 4088,
+        "stable_rttm": true,
+        "seconds": 30.501011421903968,
+        "stage_medians": {
+          "audio": 0.13753927778452635,
+          "selection": 0.00028431694954633713,
+          "segmentation": 8.605601901188493,
+          "embedding": 21.241525723598897,
+          "cluster_reconstruct": 0.5345236998982728
+        }
+      },
+      {
+        "uri": "S_R004S02C01",
+        "group": "S_R004",
+        "der": 6.941213133481687,
+        "jer": 10.76727907190848,
+        "count_error": 0,
+        "windows": 1010,
+        "embeddings": 4040,
+        "stable_rttm": true,
+        "seconds": 30.188708472065628,
+        "stage_medians": {
+          "audio": 0.12635028222575784,
+          "selection": 0.0003078170120716095,
+          "segmentation": 8.562293539289385,
+          "embedding": 21.002317917067558,
+          "cluster_reconstruct": 0.4980105319991708
+        }
+      },
+      {
+        "uri": "S_R004S03C01",
+        "group": "S_R004",
+        "der": 5.177657545365904,
+        "jer": 5.3020955211501315,
+        "count_error": 1,
+        "windows": 1014,
+        "embeddings": 4056,
+        "stable_rttm": true,
+        "seconds": 30.243986260145903,
+        "stage_medians": {
+          "audio": 0.12678541103377938,
+          "selection": 0.00030561676248908043,
+          "segmentation": 8.553898027166724,
+          "embedding": 21.056442031636834,
+          "cluster_reconstruct": 0.4948287601582706
+        }
+      },
+      {
+        "uri": "S_R004S04C01",
+        "group": "S_R004",
+        "der": 6.13123710824455,
+        "jer": 7.158560663326571,
+        "count_error": 0,
+        "windows": 1001,
+        "embeddings": 4004,
+        "stable_rttm": true,
+        "seconds": 29.86104706907645,
+        "stage_medians": {
+          "audio": 0.14348872192203999,
+          "selection": 0.0002945796586573124,
+          "segmentation": 8.43576990114525,
+          "embedding": 20.79972532996908,
+          "cluster_reconstruct": 0.4984798110090196
+        }
+      }
+    ]
+  },
+  "u40": {
+    "der": 10.736053951304939,
+    "jer": 18.292126459406244,
+    "seconds": 600.4146159035154,
+    "rtf": 0.013106315012032464,
+    "mae": 0.35,
+    "missing_speakers": 3,
+    "excess_speakers": 2,
+    "windows": 19952,
+    "embeddings": 79808,
+    "stable": 20,
+    "meetings": [
+      {
+        "uri": "L_R003S01C02",
+        "group": "L_R003",
+        "der": 14.536503100388721,
+        "jer": 32.083602276837844,
+        "count_error": -1,
+        "windows": 1029,
+        "embeddings": 4116,
+        "stable_rttm": true,
+        "seconds": 31.517880140803754,
+        "stage_medians": {
+          "audio": 0.1833595698699355,
+          "selection": 0.00030080322176218033,
+          "segmentation": 8.7633744510822,
+          "embedding": 21.936557321809232,
+          "cluster_reconstruct": 0.6408760831691325
+        }
+      },
+      {
+        "uri": "L_R003S02C02",
+        "group": "L_R003",
+        "der": 10.193514975858205,
+        "jer": 16.45973218938979,
+        "count_error": 0,
+        "windows": 979,
+        "embeddings": 3916,
+        "stable_rttm": true,
+        "seconds": 29.479598205070943,
+        "stage_medians": {
+          "audio": 0.13182600401341915,
+          "selection": 0.00031738216057419777,
+          "segmentation": 8.372608912643045,
+          "embedding": 20.413299574051052,
+          "cluster_reconstruct": 0.5541348527185619
+        }
+      },
+      {
+        "uri": "L_R003S03C02",
+        "group": "L_R003",
+        "der": 14.0287255142307,
+        "jer": 18.80930695717462,
+        "count_error": 0,
+        "windows": 987,
+        "embeddings": 3948,
+        "stable_rttm": true,
+        "seconds": 29.632094872184098,
+        "stage_medians": {
+          "audio": 0.13178606983274221,
+          "selection": 0.0003099297173321247,
+          "segmentation": 8.337419070769101,
+          "embedding": 20.54208500823006,
+          "cluster_reconstruct": 0.6047874172218144
+        }
+      },
+      {
+        "uri": "L_R003S04C02",
+        "group": "L_R003",
+        "der": 11.414346572255237,
+        "jer": 14.535336978152472,
+        "count_error": 1,
+        "windows": 1013,
+        "embeddings": 4052,
+        "stable_rttm": true,
+        "seconds": 30.500108915381134,
+        "stage_medians": {
+          "audio": 0.13079113559797406,
+          "selection": 0.0003283647820353508,
+          "segmentation": 8.591561776120216,
+          "embedding": 21.168001954909414,
+          "cluster_reconstruct": 0.6256074840202928
+        }
+      },
+      {
+        "uri": "L_R004S01C01",
+        "group": "L_R004",
+        "der": 6.492036215121804,
+        "jer": 12.153370142493733,
+        "count_error": 0,
+        "windows": 957,
+        "embeddings": 3828,
+        "stable_rttm": true,
+        "seconds": 28.98412269493565,
+        "stage_medians": {
+          "audio": 0.12841092888265848,
+          "selection": 0.00033517181873321533,
+          "segmentation": 8.167150808963925,
+          "embedding": 20.06229937588796,
+          "cluster_reconstruct": 0.6260242853313684
+        }
+      },
+      {
+        "uri": "L_R004S02C01",
+        "group": "L_R004",
+        "der": 12.572812453895107,
+        "jer": 43.163190356332706,
+        "count_error": -2,
+        "windows": 969,
+        "embeddings": 3876,
+        "stable_rttm": true,
+        "seconds": 29.427168222144246,
+        "stage_medians": {
+          "audio": 0.13321160897612572,
+          "selection": 0.0003272518515586853,
+          "segmentation": 8.300749039277434,
+          "embedding": 20.28998233610764,
+          "cluster_reconstruct": 0.6906745000742376
+        }
+      },
+      {
+        "uri": "L_R004S03C01",
+        "group": "L_R004",
+        "der": 12.285778548006027,
+        "jer": 39.188660032056774,
+        "count_error": -2,
+        "windows": 971,
+        "embeddings": 3884,
+        "stable_rttm": true,
+        "seconds": 29.368772241286933,
+        "stage_medians": {
+          "audio": 0.13096094923093915,
+          "selection": 0.00032630283385515213,
+          "segmentation": 8.263729262631387,
+          "embedding": 20.290189167950302,
+          "cluster_reconstruct": 0.6841990072280169
+        }
+      },
+      {
+        "uri": "L_R004S06C01",
+        "group": "L_R004",
+        "der": 3.389191433688866,
+        "jer": 3.8250961083517923,
+        "count_error": 0,
+        "windows": 962,
+        "embeddings": 3848,
+        "stable_rttm": true,
+        "seconds": 28.980089989025146,
+        "stage_medians": {
+          "audio": 0.14566842699423432,
+          "selection": 0.00030871713533997536,
+          "segmentation": 8.210965426173061,
+          "embedding": 20.092016892973334,
+          "cluster_reconstruct": 0.532482379116118
+        }
+      },
+      {
+        "uri": "M_R003S01C01",
+        "group": "M_R003",
+        "der": 10.662284703717269,
+        "jer": 15.203450395771256,
+        "count_error": 0,
+        "windows": 994,
+        "embeddings": 3976,
+        "stable_rttm": true,
+        "seconds": 29.943316696211696,
+        "stage_medians": {
+          "audio": 0.13187556993216276,
+          "selection": 0.0002957764081656933,
+          "segmentation": 8.453259732108563,
+          "embedding": 20.763777765911072,
+          "cluster_reconstruct": 0.5948015260510147
+        }
+      },
+      {
+        "uri": "M_R003S02C01",
+        "group": "M_R003",
+        "der": 9.208346739023082,
+        "jer": 18.124035840132578,
+        "count_error": 0,
+        "windows": 1011,
+        "embeddings": 4044,
+        "stable_rttm": true,
+        "seconds": 30.510014886967838,
+        "stage_medians": {
+          "audio": 0.13323041470721364,
+          "selection": 0.0002863369882106781,
+          "segmentation": 8.605368985328823,
+          "embedding": 21.126801282167435,
+          "cluster_reconstruct": 0.6489044260233641
+        }
+      },
+      {
+        "uri": "M_R003S04C01",
+        "group": "M_R003",
+        "der": 17.851025672726372,
+        "jer": 22.806885843552113,
+        "count_error": 0,
+        "windows": 983,
+        "embeddings": 3932,
+        "stable_rttm": true,
+        "seconds": 29.767278026789427,
+        "stage_medians": {
+          "audio": 0.13226597616448998,
+          "selection": 0.0003134435974061489,
+          "segmentation": 8.338890039827675,
+          "embedding": 20.546304651070386,
+          "cluster_reconstruct": 0.7266290537081659
+        }
+      },
+      {
+        "uri": "M_R003S05C01",
+        "group": "M_R003",
+        "der": 15.84426897980927,
+        "jer": 18.40334744199771,
+        "count_error": 0,
+        "windows": 1020,
+        "embeddings": 4080,
+        "stable_rttm": true,
+        "seconds": 30.6900547798723,
+        "stage_medians": {
+          "audio": 0.13015037681907415,
+          "selection": 0.00031406478956341743,
+          "segmentation": 8.611633456777781,
+          "embedding": 21.18521017767489,
+          "cluster_reconstruct": 0.7499446058645844
+        }
+      },
+      {
+        "uri": "S_R003S01C01",
+        "group": "S_R003",
+        "der": 11.295978493339174,
+        "jer": 15.909476837142364,
+        "count_error": 0,
+        "windows": 966,
+        "embeddings": 3864,
+        "stable_rttm": true,
+        "seconds": 28.943283343687654,
+        "stage_medians": {
+          "audio": 0.12470755213871598,
+          "selection": 0.00033193500712513924,
+          "segmentation": 8.15236986335367,
+          "embedding": 20.117853126954287,
+          "cluster_reconstruct": 0.5269720619544387
+        }
+      },
+      {
+        "uri": "S_R003S02C01",
+        "group": "S_R003",
+        "der": 10.842549150713563,
+        "jer": 12.458735976604421,
+        "count_error": 0,
+        "windows": 1028,
+        "embeddings": 4112,
+        "stable_rttm": true,
+        "seconds": 30.80356578808278,
+        "stage_medians": {
+          "audio": 0.14533583167940378,
+          "selection": 0.0003178766928613186,
+          "segmentation": 8.708836877252907,
+          "embedding": 21.427176985889673,
+          "cluster_reconstruct": 0.5400066059082747
+        }
+      },
+      {
+        "uri": "S_R003S03C01",
+        "group": "S_R003",
+        "der": 10.932528514229574,
+        "jer": 12.262262318152233,
+        "count_error": 0,
+        "windows": 993,
+        "embeddings": 3972,
+        "stable_rttm": true,
+        "seconds": 29.782097089104354,
+        "stage_medians": {
+          "audio": 0.13364453986287117,
+          "selection": 0.0002918480895459652,
+          "segmentation": 8.413291628006846,
+          "embedding": 20.687672248110175,
+          "cluster_reconstruct": 0.5217784093692899
+        }
+      },
+      {
+        "uri": "S_R003S04C01",
+        "group": "S_R003",
+        "der": 13.707370976796456,
+        "jer": 23.772708261594232,
+        "count_error": 0,
+        "windows": 1043,
+        "embeddings": 4172,
+        "stable_rttm": true,
+        "seconds": 31.17559675127268,
+        "stage_medians": {
+          "audio": 0.12970366701483727,
+          "selection": 0.000323715154081583,
+          "segmentation": 8.833394666202366,
+          "embedding": 21.651481403037906,
+          "cluster_reconstruct": 0.584554354660213
+        }
+      },
+      {
+        "uri": "S_R004S01C01",
+        "group": "S_R004",
+        "der": 9.048872328312882,
+        "jer": 11.584770817947625,
+        "count_error": 0,
+        "windows": 1022,
+        "embeddings": 4088,
+        "stable_rttm": true,
+        "seconds": 30.570092238020152,
+        "stage_medians": {
+          "audio": 0.12691513635218143,
+          "selection": 0.00030448101460933685,
+          "segmentation": 8.630433914717287,
+          "embedding": 21.24755444796756,
+          "cluster_reconstruct": 0.5421292898245156
+        }
+      },
+      {
+        "uri": "S_R004S02C01",
+        "group": "S_R004",
+        "der": 6.93268840707356,
+        "jer": 10.594048001752173,
+        "count_error": 0,
+        "windows": 1010,
+        "embeddings": 4040,
+        "stable_rttm": true,
+        "seconds": 30.131503695156425,
+        "stage_medians": {
+          "audio": 0.1348621970973909,
+          "selection": 0.00027762679383158684,
+          "segmentation": 8.54530518129468,
+          "embedding": 20.949573777616024,
+          "cluster_reconstruct": 0.5014849123544991
+        }
+      },
+      {
+        "uri": "S_R004S03C01",
+        "group": "S_R004",
+        "der": 5.294318358102271,
+        "jer": 5.416486162351298,
+        "count_error": 1,
+        "windows": 1014,
+        "embeddings": 4056,
+        "stable_rttm": true,
+        "seconds": 30.320196252316236,
+        "stage_medians": {
+          "audio": 0.13064371095970273,
+          "selection": 0.0003027389757335186,
+          "segmentation": 8.567194348201156,
+          "embedding": 21.120483045000583,
+          "cluster_reconstruct": 0.5018427739851177
+        }
+      },
+      {
+        "uri": "S_R004S04C01",
+        "group": "S_R004",
+        "der": 6.048066044270614,
+        "jer": 7.0055646801414015,
+        "count_error": 0,
+        "windows": 1001,
+        "embeddings": 4004,
+        "stable_rttm": true,
+        "seconds": 29.88778107520193,
+        "stage_medians": {
+          "audio": 0.1493624090217054,
+          "selection": 0.00033874716609716415,
+          "segmentation": 8.466651977971196,
+          "embedding": 20.830074161756784,
+          "cluster_reconstruct": 0.49470688914880157
+        }
+      }
+    ]
+  },
+  "dense": {
+    "der": 10.608932998705008,
+    "jer": 16.418890866803892,
+    "seconds": 853.471896153409,
+    "rtf": 0.018630245214917903,
+    "mae": 0.45,
+    "missing_speakers": 2,
+    "excess_speakers": 6,
+    "windows": 28463,
+    "embeddings": 113852,
+    "stable": 20,
+    "meetings": [
+      {
+        "uri": "L_R003S01C02",
+        "group": "L_R003",
+        "der": 12.93047308613238,
+        "jer": 21.731924674593827,
+        "count_error": 1,
+        "windows": 1468,
+        "embeddings": 5872,
+        "stable_rttm": true,
+        "seconds": 44.15636053867638,
+        "stage_medians": {
+          "audio": 0.1865580128505826,
+          "selection": 0.0003261640667915344,
+          "segmentation": 12.508906781673431,
+          "embedding": 30.56332664238289,
+          "cluster_reconstruct": 0.915590840857476
+        }
+      },
+      {
+        "uri": "L_R003S02C02",
+        "group": "L_R003",
+        "der": 9.900514442322205,
+        "jer": 16.484846498336335,
+        "count_error": 0,
+        "windows": 1396,
+        "embeddings": 5584,
+        "stable_rttm": true,
+        "seconds": 41.981564197689295,
+        "stage_medians": {
+          "audio": 0.13055194122716784,
+          "selection": 0.00030785705894231796,
+          "segmentation": 11.885917675215751,
+          "embedding": 29.23481619404629,
+          "cluster_reconstruct": 0.7213844088837504
+        }
+      },
+      {
+        "uri": "L_R003S03C02",
+        "group": "L_R003",
+        "der": 14.297104616218059,
+        "jer": 20.473425688424737,
+        "count_error": 0,
+        "windows": 1409,
+        "embeddings": 5636,
+        "stable_rttm": true,
+        "seconds": 42.15161668229848,
+        "stage_medians": {
+          "audio": 0.13832882698625326,
+          "selection": 0.0003194487653672695,
+          "segmentation": 11.925337747205049,
+          "embedding": 29.37405842076987,
+          "cluster_reconstruct": 0.7651371797546744
+        }
+      },
+      {
+        "uri": "L_R003S04C02",
+        "group": "L_R003",
+        "der": 11.189936270615448,
+        "jer": 14.206818610872679,
+        "count_error": 1,
+        "windows": 1445,
+        "embeddings": 5780,
+        "stable_rttm": true,
+        "seconds": 43.457835846580565,
+        "stage_medians": {
+          "audio": 0.13750311266630888,
+          "selection": 0.00028591277077794075,
+          "segmentation": 12.254611673764884,
+          "embedding": 30.17584524396807,
+          "cluster_reconstruct": 0.8060510600917041
+        }
+      },
+      {
+        "uri": "L_R004S01C01",
+        "group": "L_R004",
+        "der": 6.5567522520829105,
+        "jer": 12.389343227285698,
+        "count_error": 0,
+        "windows": 1364,
+        "embeddings": 5456,
+        "stable_rttm": true,
+        "seconds": 41.23069991404191,
+        "stage_medians": {
+          "audio": 0.14123623119667172,
+          "selection": 0.00030581094324588776,
+          "segmentation": 11.655850124079734,
+          "embedding": 28.622458081692457,
+          "cluster_reconstruct": 0.7889530779793859
+        }
+      },
+      {
+        "uri": "L_R004S02C01",
+        "group": "L_R004",
+        "der": 10.06770801373174,
+        "jer": 30.989362035999424,
+        "count_error": -1,
+        "windows": 1383,
+        "embeddings": 5532,
+        "stable_rttm": true,
+        "seconds": 41.935478799045086,
+        "stage_medians": {
+          "audio": 0.13032859517261386,
+          "selection": 0.0002899360843002796,
+          "segmentation": 11.773710707202554,
+          "embedding": 28.9150614971295,
+          "cluster_reconstruct": 1.1276205349713564
+        }
+      },
+      {
+        "uri": "L_R004S03C01",
+        "group": "L_R004",
+        "der": 10.073885894182922,
+        "jer": 27.981134287701835,
+        "count_error": -1,
+        "windows": 1384,
+        "embeddings": 5536,
+        "stable_rttm": true,
+        "seconds": 41.85053257411346,
+        "stage_medians": {
+          "audio": 0.1363267358392477,
+          "selection": 0.00029857736080884933,
+          "segmentation": 11.810910628177226,
+          "embedding": 28.890776337124407,
+          "cluster_reconstruct": 0.9768573329783976
+        }
+      },
+      {
+        "uri": "L_R004S06C01",
+        "group": "L_R004",
+        "der": 3.3519884974352596,
+        "jer": 3.7357518186749226,
+        "count_error": 0,
+        "windows": 1373,
+        "embeddings": 5492,
+        "stable_rttm": true,
+        "seconds": 41.23609699495137,
+        "stage_medians": {
+          "audio": 0.1284022438339889,
+          "selection": 0.0003173709847033024,
+          "segmentation": 11.690193874295801,
+          "embedding": 28.69352031406015,
+          "cluster_reconstruct": 0.6505972151644528
+        }
+      },
+      {
+        "uri": "M_R003S01C01",
+        "group": "M_R003",
+        "der": 10.52089548724485,
+        "jer": 13.577391094130153,
+        "count_error": 1,
+        "windows": 1418,
+        "embeddings": 5672,
+        "stable_rttm": true,
+        "seconds": 42.551660432014614,
+        "stage_medians": {
+          "audio": 0.15194005379453301,
+          "selection": 0.00029467418789863586,
+          "segmentation": 12.085823226254433,
+          "embedding": 29.549061662051827,
+          "cluster_reconstruct": 0.7673874590545893
+        }
+      },
+      {
+        "uri": "M_R003S02C01",
+        "group": "M_R003",
+        "der": 9.411107665286112,
+        "jer": 17.126424772229406,
+        "count_error": 0,
+        "windows": 1442,
+        "embeddings": 5768,
+        "stable_rttm": true,
+        "seconds": 43.433630572166294,
+        "stage_medians": {
+          "audio": 0.13473531370982528,
+          "selection": 0.00032111816108226776,
+          "segmentation": 12.30341570917517,
+          "embedding": 30.125080208759755,
+          "cluster_reconstruct": 0.8985499031841755
+        }
+      },
+      {
+        "uri": "M_R003S04C01",
+        "group": "M_R003",
+        "der": 18.391535721876316,
+        "jer": 23.720636618560835,
+        "count_error": 0,
+        "windows": 1402,
+        "embeddings": 5608,
+        "stable_rttm": true,
+        "seconds": 42.27913823677227,
+        "stage_medians": {
+          "audio": 0.1360555230639875,
+          "selection": 0.0002808673307299614,
+          "segmentation": 11.882421585731208,
+          "embedding": 29.22501802071929,
+          "cluster_reconstruct": 1.023838885128498
+        }
+      },
+      {
+        "uri": "M_R003S05C01",
+        "group": "M_R003",
+        "der": 16.427390850119824,
+        "jer": 16.690791203171127,
+        "count_error": 2,
+        "windows": 1455,
+        "embeddings": 5820,
+        "stable_rttm": true,
+        "seconds": 43.65906959678978,
+        "stage_medians": {
+          "audio": 0.1278610466979444,
+          "selection": 0.000313442200422287,
+          "segmentation": 12.318610416725278,
+          "embedding": 30.21405490487814,
+          "cluster_reconstruct": 1.02770935324952
+        }
+      },
+      {
+        "uri": "S_R003S01C01",
+        "group": "S_R003",
+        "der": 11.365893751459739,
+        "jer": 15.929953248626036,
+        "count_error": 0,
+        "windows": 1379,
+        "embeddings": 5516,
+        "stable_rttm": true,
+        "seconds": 41.121466590091586,
+        "stage_medians": {
+          "audio": 0.12989165307953954,
+          "selection": 0.00032069673761725426,
+          "segmentation": 11.669875137973577,
+          "embedding": 28.663429712876678,
+          "cluster_reconstruct": 0.6556091560050845
+        }
+      },
+      {
+        "uri": "S_R003S02C01",
+        "group": "S_R003",
+        "der": 11.445620285575568,
+        "jer": 13.468513402299903,
+        "count_error": 0,
+        "windows": 1467,
+        "embeddings": 5868,
+        "stable_rttm": true,
+        "seconds": 43.897950924001634,
+        "stage_medians": {
+          "audio": 0.13001103792339563,
+          "selection": 0.00031695887446403503,
+          "segmentation": 12.45956830214709,
+          "embedding": 30.592983482871205,
+          "cluster_reconstruct": 0.7109734951518476
+        }
+      },
+      {
+        "uri": "S_R003S03C01",
+        "group": "S_R003",
+        "der": 12.648765853591087,
+        "jer": 14.216266492823499,
+        "count_error": 1,
+        "windows": 1416,
+        "embeddings": 5664,
+        "stable_rttm": true,
+        "seconds": 42.299848441034555,
+        "stage_medians": {
+          "audio": 0.1249180156737566,
+          "selection": 0.00030931178480386734,
+          "segmentation": 11.958657632116228,
+          "embedding": 29.483725938014686,
+          "cluster_reconstruct": 0.7327268859371543
+        }
+      },
+      {
+        "uri": "S_R003S04C01",
+        "group": "S_R003",
+        "der": 13.945089790633928,
+        "jer": 24.320362573343075,
+        "count_error": 0,
+        "windows": 1488,
+        "embeddings": 5952,
+        "stable_rttm": true,
+        "seconds": 44.31064128316939,
+        "stage_medians": {
+          "audio": 0.1300692530348897,
+          "selection": 0.0003178119659423828,
+          "segmentation": 12.530230472795665,
+          "embedding": 30.869744930882007,
+          "cluster_reconstruct": 0.7843568930402398
+        }
+      },
+      {
+        "uri": "S_R004S01C01",
+        "group": "S_R004",
+        "der": 9.23495688977239,
+        "jer": 11.607113086686937,
+        "count_error": 0,
+        "windows": 1458,
+        "embeddings": 5832,
+        "stable_rttm": true,
+        "seconds": 43.56909657875076,
+        "stage_medians": {
+          "audio": 0.14284612284973264,
+          "selection": 0.0002944893203675747,
+          "segmentation": 12.379841753747314,
+          "embedding": 30.28093941323459,
+          "cluster_reconstruct": 0.6818501907400787
+        }
+      },
+      {
+        "uri": "S_R004S02C01",
+        "group": "S_R004",
+        "der": 6.999406562578667,
+        "jer": 10.770589196265416,
+        "count_error": 0,
+        "windows": 1441,
+        "embeddings": 5764,
+        "stable_rttm": true,
+        "seconds": 42.90495092095807,
+        "stage_medians": {
+          "audio": 0.12645614612847567,
+          "selection": 0.00031093694269657135,
+          "segmentation": 12.195043860934675,
+          "embedding": 29.956453477032483,
+          "cluster_reconstruct": 0.6329821269027889
+        }
+      },
+      {
+        "uri": "S_R004S03C01",
+        "group": "S_R004",
+        "der": 5.360246179382557,
+        "jer": 5.477236157074635,
+        "count_error": 1,
+        "windows": 1446,
+        "embeddings": 5784,
+        "stable_rttm": true,
+        "seconds": 42.94282666128129,
+        "stage_medians": {
+          "audio": 0.13180747907608747,
+          "selection": 0.00030417880043387413,
+          "segmentation": 12.235958185978234,
+          "embedding": 30.000772366765887,
+          "cluster_reconstruct": 0.6123156910762191
+        }
+      },
+      {
+        "uri": "S_R004S04C01",
+        "group": "S_R004",
+        "der": 6.173789521888983,
+        "jer": 7.17969504282125,
+        "count_error": 0,
+        "windows": 1429,
+        "embeddings": 5716,
+        "stable_rttm": true,
+        "seconds": 42.501430368982255,
+        "stage_medians": {
+          "audio": 0.12816870212554932,
+          "selection": 0.0002760789357125759,
+          "segmentation": 12.061563909985125,
+          "embedding": 29.603790818713605,
+          "cluster_reconstruct": 0.6440706560388207
+        }
+      }
+    ]
+  }
+}

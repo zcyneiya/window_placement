@@ -1,0 +1,140 @@
+{
+  "dataset": "DiPCo",
+  "split": "eval",
+  "channel": "CH1",
+  "devices": {
+    "S01": "U01",
+    "S03": "U04",
+    "S06": "U04",
+    "S07": "U01",
+    "S08": "U01"
+  },
+  "sessions": [
+    "S01",
+    "S03",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "speaker_groups": {
+    "S06": "P21-P24",
+    "S07": "P21-P24"
+  },
+  "rows": {
+    "S01": {
+      "audio": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/audio/S01_U01.CH1.wav",
+      "json": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/json/S01.json",
+      "reference": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S01.rttm",
+      "uem": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S01.uem",
+      "duration": 2845.21875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "utterances": 903,
+      "speakers": [
+        "P01",
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "group": "S01",
+      "sha256": {
+        "<REMOTE_PATH>": "c8684d10e216ed328ab0bb1f12f75af694f69b64aa49a069fd56b0c624c8d81f",
+        "<REMOTE_PATH>": "8de69551abbce18d7729d0bdfc83c167775627e1dc099074b0dc76495a5e120e",
+        "<REMOTE_PATH>": "f69dca96e28c4012926a507bc5da19e52e45eb07bfeeae9485f069b2fe413e57",
+        "<REMOTE_PATH>": "84ef5bea8326a072cd1023f2d20743c72318941f4157fcd918eb72c84969b8cf"
+      }
+    },
+    "S03": {
+      "audio": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/audio/S03_U04.CH1.wav",
+      "json": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/json/S03.json",
+      "reference": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S03.rttm",
+      "uem": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S03.uem",
+      "duration": 2796.78125,
+      "sample_rate": 16000,
+      "channels": 1,
+      "utterances": 1127,
+      "speakers": [
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+      ],
+      "group": "S03",
+      "sha256": {
+        "<REMOTE_PATH>": "56d626f444c522b362e6746678ad49e5eee9db119c0be0e33552d2f2c9fdf066",
+        "<REMOTE_PATH>": "47395f6468603ff876258b20e220106fda17238a65dc344bb811b4a502c2c666",
+        "<REMOTE_PATH>": "2c035391d80a693202baafdafa663796082d4ffe82938239e9e8d85fb6191b3b",
+        "<REMOTE_PATH>": "3fb1f5bcc4ee8fddf08ed45b0182bd852d6b965392916c0a4c12f539b59b2c26"
+      }
+    },
+    "S06": {
+      "audio": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/audio/S06_U04.CH1.wav",
+      "json": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/json/S06.json",
+      "reference": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S06.rttm",
+      "uem": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S06.uem",
+      "duration": 1203.96875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "utterances": 462,
+      "speakers": [
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "group": "P21-P24",
+      "sha256": {
+        "<REMOTE_PATH>": "bd02fbe45b47806e68c9ad1d66a134df7b23ff2d7204d9145a51f171844d8502",
+        "<REMOTE_PATH>": "e51d553a7e9f8b508bf4a5846ba79ed42f0935dbfd9bdbccdff73773734e361e",
+        "<REMOTE_PATH>": "db344b0366a69807a370030d60ce59f11f564b4e7da2bda648d451a0c4a5b619",
+        "<REMOTE_PATH>": "05b42d0a142f8f2349432a65c6c054e6c0ad905a1fa6f323fe14fbeb2c46315c"
+      }
+    },
+    "S07": {
+      "audio": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/audio/S07_U01.CH1.wav",
+      "json": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/json/S07.json",
+      "reference": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S07.rttm",
+      "uem": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S07.uem",
+      "duration": 1575.25,
+      "sample_rate": 16000,
+      "channels": 1,
+      "utterances": 581,
+      "speakers": [
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "group": "P21-P24",
+      "sha256": {
+        "<REMOTE_PATH>": "57c90c94da96cbb4799892ac424cad57216e014c3c4b9dc3c992f87c3bbf73aa",
+        "<REMOTE_PATH>": "7b9faea3b75c64da85e68eb28b8200a007bf8e93b011626e7143ca7afd36a4b1",
+        "<REMOTE_PATH>": "bdbedf412ef22fdae5d4df09e35b5b7b4d844c65fc85cc3e2276fe875dbcd674",
+        "<REMOTE_PATH>": "d2c2c84153f45fab377f929bac0c8204d89bbe102d45304026edcc99ee314f25"
+      }
+    },
+    "S08": {
+      "audio": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/audio/S08_U01.CH1.wav",
+      "json": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/json/S08.json",
+      "reference": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S08.rttm",
+      "uem": "OMITTED_REMOTE_ROOT/autodl-tmp/dipco_eval_20261201/reference/S08.uem",
+      "duration": 948.875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "utterances": 332,
+      "speakers": [
+        "P25",
+        "P26",
+        "P27",
+        "P28"
+      ],
+      "group": "S08",
+      "sha256": {
+        "<REMOTE_PATH>": "4fe5be05178306035d735e694550ba670dc0eb2eae995f888038609a0d1b08b9",
+        "<REMOTE_PATH>": "4e3b1e48b9a28b117089ceb86364b43f32714265827dc6ffc95af2137e38643a",
+        "<REMOTE_PATH>": "71afd6df8e7418b6ab0be8d87ac52d398cf88a34a2ede3ba8157ab091eabfb58",
+        "<REMOTE_PATH>": "1350be468d591ccde47aff7b6a5f6502b9c76e4d728e716b9a066e1727bb76af"
+      }
+    }
+  }
+}

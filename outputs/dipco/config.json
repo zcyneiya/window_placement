@@ -1,0 +1,28 @@
+{
+  "dataset": "DiPCo",
+  "split": "eval five-session single-channel",
+  "channel": "CH1",
+  "devices": {
+    "S01": "U01",
+    "S03": "U04",
+    "S06": "U04",
+    "S07": "U01",
+    "S08": "U01"
+  },
+  "methods": [
+    "sparse",
+    "o40",
+    "u40",
+    "dense"
+  ],
+  "repeats": 3,
+  "window_seconds": 16,
+  "sparse_stride_seconds": 3.2,
+  "dense_stride_seconds": 1.6,
+  "supplementation_ratio": 0.4,
+  "metric_collar_seconds": 0,
+  "skip_overlap": false,
+  "manifest_sha256": "0f59742f415ddb9dbc4431ca016d6a25e5572266415884d615feacce1a14e807",
+  "runner_sha256": "df320ca648a13862434a60584d0f8780cf5b6f4ef670d9c6d52f4e125e7d7371",
+  "core_sha256": "be70598a697efc9f7e92ea60f9018f494ce7017c1cdff33c2e9979267e0c11a1"
+}

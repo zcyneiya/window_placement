@@ -1,0 +1,346 @@
+{
+  "sparse": {
+    "der": 36.846043115103136,
+    "jer": 47.19850103952239,
+    "seconds": 89.36595112271607,
+    "rtf": 0.009537359337809834,
+    "windows": 2911,
+    "groups": {
+      "S01": {
+        "meetings": 1,
+        "der_mean": 34.43029835390886,
+        "jer_mean": 47.267114455567096
+      },
+      "S03": {
+        "meetings": 1,
+        "der_mean": 33.95494928846578,
+        "jer_mean": 40.142049393317095
+      },
+      "P21-P24": {
+        "meetings": 2,
+        "der_mean": 36.775678567339355,
+        "jer_mean": 43.676944390574434
+      },
+      "S08": {
+        "meetings": 1,
+        "der_mean": 55.62696859663261,
+        "jer_mean": 61.22945256757891
+      }
+    },
+    "sessions": [
+      {
+        "uri": "S01",
+        "group": "S01",
+        "der": 34.43029835390886,
+        "jer": 47.267114455567096,
+        "count_error": 0,
+        "windows": 886,
+        "embeddings": 3544,
+        "seconds": 27.312008757144213,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S03",
+        "group": "S03",
+        "der": 33.95494928846578,
+        "jer": 40.142049393317095,
+        "count_error": 0,
+        "windows": 870,
+        "embeddings": 3480,
+        "seconds": 26.492967939004302,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S06",
+        "group": "P21-P24",
+        "der": 36.0147762692854,
+        "jer": 39.81882133031566,
+        "count_error": 0,
+        "windows": 373,
+        "embeddings": 1492,
+        "seconds": 11.453709278255701,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S07",
+        "group": "P21-P24",
+        "der": 37.53658086539332,
+        "jer": 47.53506745083321,
+        "count_error": 0,
+        "windows": 489,
+        "embeddings": 1956,
+        "seconds": 15.045913262292743,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S08",
+        "group": "S08",
+        "der": 55.62696859663261,
+        "jer": 61.22945256757891,
+        "count_error": 0,
+        "windows": 293,
+        "embeddings": 1172,
+        "seconds": 9.06135188601911,
+        "stable_rttm": true
+      }
+    ]
+  },
+  "o40": {
+    "der": 36.085871424758324,
+    "jer": 45.48965440343672,
+    "seconds": 124.71980203874409,
+    "rtf": 0.013310411332730166,
+    "windows": 4078,
+    "groups": {
+      "S01": {
+        "meetings": 1,
+        "der_mean": 34.5528752436642,
+        "jer_mean": 47.67983673908541
+      },
+      "S03": {
+        "meetings": 1,
+        "der_mean": 33.88539455407888,
+        "jer_mean": 39.967262857127054
+      },
+      "P21-P24": {
+        "meetings": 2,
+        "der_mean": 34.770533621250266,
+        "jer_mean": 39.28912167781664
+      },
+      "S08": {
+        "meetings": 1,
+        "der_mean": 55.590971401065204,
+        "jer_mean": 61.22292906533785
+      }
+    },
+    "sessions": [
+      {
+        "uri": "S01",
+        "group": "S01",
+        "der": 34.5528752436642,
+        "jer": 47.67983673908541,
+        "count_error": 0,
+        "windows": 1241,
+        "embeddings": 4964,
+        "seconds": 37.91488678008318,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S03",
+        "group": "S03",
+        "der": 33.88539455407888,
+        "jer": 39.967262857127054,
+        "count_error": 0,
+        "windows": 1218,
+        "embeddings": 4872,
+        "seconds": 37.208249589428306,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S06",
+        "group": "P21-P24",
+        "der": 36.10274267381351,
+        "jer": 39.82355490510002,
+        "count_error": 0,
+        "windows": 523,
+        "embeddings": 2092,
+        "seconds": 15.992115572094917,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S07",
+        "group": "P21-P24",
+        "der": 33.43832456868703,
+        "jer": 38.75468845053326,
+        "count_error": 0,
+        "windows": 685,
+        "embeddings": 2740,
+        "seconds": 20.987018819898367,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S08",
+        "group": "S08",
+        "der": 55.590971401065204,
+        "jer": 61.22292906533785,
+        "count_error": 0,
+        "windows": 411,
+        "embeddings": 1644,
+        "seconds": 12.617531277239323,
+        "stable_rttm": true
+      }
+    ]
+  },
+  "u40": {
+    "der": 35.75811963194202,
+    "jer": 45.35658752414656,
+    "seconds": 124.69715144857764,
+    "rtf": 0.013307994004710747,
+    "windows": 4078,
+    "groups": {
+      "S01": {
+        "meetings": 1,
+        "der_mean": 34.614502111760444,
+        "jer_mean": 49.2303138820794
+      },
+      "S03": {
+        "meetings": 1,
+        "der_mean": 33.44534423565801,
+        "jer_mean": 39.3222538274277
+      },
+      "P21-P24": {
+        "meetings": 2,
+        "der_mean": 34.26439639894596,
+        "jer_mean": 38.796676293617374
+      },
+      "S08": {
+        "meetings": 1,
+        "der_mean": 54.973786925902324,
+        "jer_mean": 60.637017323990946
+      }
+    },
+    "sessions": [
+      {
+        "uri": "S01",
+        "group": "S01",
+        "der": 34.614502111760444,
+        "jer": 49.2303138820794,
+        "count_error": 0,
+        "windows": 1241,
+        "embeddings": 4964,
+        "seconds": 38.07482817582786,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S03",
+        "group": "S03",
+        "der": 33.44534423565801,
+        "jer": 39.3222538274277,
+        "count_error": 0,
+        "windows": 1218,
+        "embeddings": 4872,
+        "seconds": 37.05358036234975,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S06",
+        "group": "P21-P24",
+        "der": 35.257965230773266,
+        "jer": 39.092015046945896,
+        "count_error": 0,
+        "windows": 523,
+        "embeddings": 2092,
+        "seconds": 15.897614421322942,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S07",
+        "group": "P21-P24",
+        "der": 33.270827567118666,
+        "jer": 38.50133754028885,
+        "count_error": 0,
+        "windows": 685,
+        "embeddings": 2740,
+        "seconds": 21.034683721140027,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S08",
+        "group": "S08",
+        "der": 54.973786925902324,
+        "jer": 60.637017323990946,
+        "count_error": 0,
+        "windows": 411,
+        "embeddings": 1644,
+        "seconds": 12.636444767937064,
+        "stable_rttm": true
+      }
+    ]
+  },
+  "dense": {
+    "der": 35.824135532113,
+    "jer": 42.86746164883113,
+    "seconds": 177.27900565229356,
+    "rtf": 0.018919661892635126,
+    "windows": 5814,
+    "groups": {
+      "S01": {
+        "meetings": 1,
+        "der_mean": 33.44978476283262,
+        "jer_mean": 41.4010070725985
+      },
+      "S03": {
+        "meetings": 1,
+        "der_mean": 33.93277773409847,
+        "jer_mean": 40.031542808114736
+      },
+      "P21-P24": {
+        "meetings": 2,
+        "der_mean": 34.66363991635079,
+        "jer_mean": 38.94572553431583
+      },
+      "S08": {
+        "meetings": 1,
+        "der_mean": 56.16043866349939,
+        "jer_mean": 55.01330729481077
+      }
+    },
+    "sessions": [
+      {
+        "uri": "S01",
+        "group": "S01",
+        "der": 33.44978476283262,
+        "jer": 41.4010070725985,
+        "count_error": 0,
+        "windows": 1770,
+        "embeddings": 7080,
+        "seconds": 54.1320193130523,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S03",
+        "group": "S03",
+        "der": 33.93277773409847,
+        "jer": 40.031542808114736,
+        "count_error": 0,
+        "windows": 1739,
+        "embeddings": 6956,
+        "seconds": 52.99877807684243,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S06",
+        "group": "P21-P24",
+        "der": 36.09178762862397,
+        "jer": 39.613956562066036,
+        "count_error": 0,
+        "windows": 744,
+        "embeddings": 2976,
+        "seconds": 22.57033452950418,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S07",
+        "group": "P21-P24",
+        "der": 33.235492204077616,
+        "jer": 38.27749450656561,
+        "count_error": 0,
+        "windows": 976,
+        "embeddings": 3904,
+        "seconds": 29.679581930860877,
+        "stable_rttm": true
+      },
+      {
+        "uri": "S08",
+        "group": "S08",
+        "der": 56.16043866349939,
+        "jer": 55.01330729481077,
+        "count_error": 2,
+        "windows": 585,
+        "embeddings": 2340,
+        "seconds": 17.898291802033782,
+        "stable_rttm": true
+      }
+    ]
+  }
+}

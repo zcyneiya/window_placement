@@ -1,0 +1,7 @@
+{
+  "phase": "validation",
+  "dataset": "aishell4",
+  "repeats": 3,
+  "manifest": "cc2a90551964d7babe122ac1b4e370cc6461cbaefccf734ddb4456affed9d74a",
+  "script": "be70598a697efc9f7e92ea60f9018f494ce7017c1cdff33c2e9979267e0c11a1"
+}

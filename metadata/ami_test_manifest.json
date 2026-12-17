@@ -1,0 +1,191 @@
+{
+  "holdout": [
+    "IS1009a",
+    "IS1009b",
+    "IS1009c",
+    "IS1009d",
+    "ES2004a",
+    "ES2004b",
+    "ES2004c",
+    "ES2004d",
+    "TS3003a",
+    "TS3003b",
+    "TS3003c",
+    "TS3003d",
+    "EN2002a",
+    "EN2002b",
+    "EN2002c",
+    "EN2002d"
+  ],
+  "rows": {
+    "IS1009a": {
+      "group": "IS1009",
+      "duration": 838.9973125,
+      "audio": "OMITTED_LOCAL_PATH/IS1009a.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/IS1009a.rttm",
+      "uem": "OMITTED_LOCAL_PATH/IS1009a.uem"
+    },
+    "IS1009b": {
+      "group": "IS1009",
+      "duration": 2052.4373125,
+      "audio": "OMITTED_LOCAL_PATH/IS1009b.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/IS1009b.rttm",
+      "uem": "OMITTED_LOCAL_PATH/IS1009b.uem"
+    },
+    "IS1009c": {
+      "group": "IS1009",
+      "duration": 1820.842625,
+      "audio": "OMITTED_LOCAL_PATH/IS1009c.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/IS1009c.rttm",
+      "uem": "OMITTED_LOCAL_PATH/IS1009c.uem"
+    },
+    "IS1009d": {
+      "group": "IS1009",
+      "duration": 1944.6613125,
+      "audio": "OMITTED_LOCAL_PATH/IS1009d.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/IS1009d.rttm",
+      "uem": "OMITTED_LOCAL_PATH/IS1009d.uem"
+    },
+    "ES2004a": {
+      "group": "ES2004",
+      "duration": 1049.3546875,
+      "audio": "OMITTED_LOCAL_PATH/ES2004a.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/ES2004a.rttm",
+      "uem": "OMITTED_LOCAL_PATH/ES2004a.uem"
+    },
+    "ES2004b": {
+      "group": "ES2004",
+      "duration": 2345.493375,
+      "audio": "OMITTED_LOCAL_PATH/ES2004b.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/ES2004b.rttm",
+      "uem": "OMITTED_LOCAL_PATH/ES2004b.uem"
+    },
+    "ES2004c": {
+      "group": "ES2004",
+      "duration": 2334.368,
+      "audio": "OMITTED_LOCAL_PATH/ES2004c.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/ES2004c.rttm",
+      "uem": "OMITTED_LOCAL_PATH/ES2004c.uem"
+    },
+    "ES2004d": {
+      "group": "ES2004",
+      "duration": 2222.2906875,
+      "audio": "OMITTED_LOCAL_PATH/ES2004d.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/ES2004d.rttm",
+      "uem": "OMITTED_LOCAL_PATH/ES2004d.uem"
+    },
+    "TS3003a": {
+      "group": "TS3003",
+      "duration": 1505.642625,
+      "audio": "OMITTED_LOCAL_PATH/TS3003a.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/TS3003a.rttm",
+      "uem": "OMITTED_LOCAL_PATH/TS3003a.uem"
+    },
+    "TS3003b": {
+      "group": "TS3003",
+      "duration": 2210.304,
+      "audio": "OMITTED_LOCAL_PATH/TS3003b.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/TS3003b.rttm",
+      "uem": "OMITTED_LOCAL_PATH/TS3003b.uem"
+    },
+    "TS3003c": {
+      "group": "TS3003",
+      "duration": 2570.0,
+      "audio": "OMITTED_LOCAL_PATH/TS3003c.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/TS3003c.rttm",
+      "uem": "OMITTED_LOCAL_PATH/TS3003c.uem"
+    },
+    "TS3003d": {
+      "group": "TS3003",
+      "duration": 2618.2,
+      "audio": "OMITTED_LOCAL_PATH/TS3003d.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/TS3003d.rttm",
+      "uem": "OMITTED_LOCAL_PATH/TS3003d.uem"
+    },
+    "EN2002a": {
+      "group": "EN2002",
+      "duration": 2142.709375,
+      "audio": "OMITTED_LOCAL_PATH/EN2002a.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/EN2002a.rttm",
+      "uem": "OMITTED_LOCAL_PATH/EN2002a.uem"
+    },
+    "EN2002b": {
+      "group": "EN2002",
+      "duration": 1786.848,
+      "audio": "OMITTED_LOCAL_PATH/EN2002b.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/EN2002b.rttm",
+      "uem": "OMITTED_LOCAL_PATH/EN2002b.uem"
+    },
+    "EN2002c": {
+      "group": "EN2002",
+      "duration": 2972.256,
+      "audio": "OMITTED_LOCAL_PATH/EN2002c.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/EN2002c.rttm",
+      "uem": "OMITTED_LOCAL_PATH/EN2002c.uem"
+    },
+    "EN2002d": {
+      "group": "EN2002",
+      "duration": 2209.8986875,
+      "audio": "OMITTED_LOCAL_PATH/EN2002d.Array1-01.wav",
+      "reference": "OMITTED_LOCAL_PATH/EN2002d.rttm",
+      "uem": "OMITTED_LOCAL_PATH/EN2002d.uem"
+    }
+  },
+  "sha256": {
+    "model/config.toml": "00f01811b2ad353a8feff67aa24980ebb54081daed5853347ebdc40a476fd7c0",
+    "model/pytorch_model.bin": "2f65bc7772c92f90b6ff2ef1d7bdd068584828ed4578e6e48754380220aae979",
+    "embedding_model.bin": "366edf44f4c80889a3eb7a9d7bdf02c4aede3127f7dd15e274dcdb826b143c56",
+    "model/plda/plda.npz": "9b77bcd840692710dd3496f62ecfeed8d8e5f002fd991b785079b244eab7d255",
+    "model/plda/xvec_transform.npz": "325f1ce8e48f7e55e9c8aa47e05d2766b7c48c4b25b8de8dd751e7a4cc5fbe8f",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009a.Array1-01.wav": "23fd54fd6dbe23870f10317b256f7c648fe0fd587e56d2f940840309f1578b60",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009a.rttm": "ba38d35ca567f3f1e061d90fdc33579ce60d2060fc8664eaeb77d2e0fcd88b01",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009a.uem": "afdc9548c0178876108b7ac88b0464ace094fab910c5e8661c135837b81514c6",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009b.Array1-01.wav": "d4f4556adb90eac335d3a50e5cfcd36b3186e8de0ba1b3f0b07a3d21088e7ba3",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009b.rttm": "5cb6ae3948c09ce8356991cc79bb593abc1f0d23f1dbadeeb88e17e055283e67",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009b.uem": "2370ae36daa0067211ef8508b537410304b53af11f0390f52c29c6ab2094f258",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009c.Array1-01.wav": "53211f01571e702be9c7871dd042951c3a787c85d5f501fa950967acd5374b9f",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009c.rttm": "356ec69ac61ceec7f95ea66108a6dfe917e83e977f66487c525de5c18b02bbb2",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009c.uem": "eff2f847c289329c21259105ae75118ea67b5d33ec96cb9b9249c0fea87e00bd",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009d.Array1-01.wav": "7f568d1eafa0802a0eb6d8ad975eb182568dfda2b815ae338fd8b9967aa2b5d1",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009d.rttm": "512f5b84fefaa9a5049ace143ef1a24b219baca6fcfe64a9a8c30b7331fe2e4a",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/IS1009d.uem": "1a4eafc5abef24a763b2c718dce928f37821fdb7f0ed21a0223f19ff4ad07c9c",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004a.Array1-01.wav": "6936edac5d0904fc5c4ab175546c5cc5366601fdc1b1e5183a6ea2c10f05d150",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004a.rttm": "9869c6146c2fd9595403edb36c2caeda65c12ffa2c0af4ce48d6814b673fd5a9",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004a.uem": "514373eae2841ddf15fb07938a7d74bbecc2acad8afc2a28a93e0f7b24bfb446",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004b.Array1-01.wav": "8a58a53413f7a47a29f8bd4d1b49e42cd4874eecc0c3f023c28a4702ecb50d88",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004b.rttm": "97a04fa14a37249b09581969939e5024324bbe3fc9c7a77e19976af41147ad7d",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004b.uem": "dd5deb09abaedbce54872c17150c51808143b90b995732f4d3274ea7560ecc75",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004c.Array1-01.wav": "dc11abf7f87d1ca14a4d08f31d2356ec06541a19bae63700d6e64951d69c0cb7",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004c.rttm": "fccef2416fe556133db1784f4f755029fd8961d2929b69e102375240e95493ed",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004c.uem": "2b5f3a3c8c1c11b748cf10be4a17f0a98ec684f7bf4244f95e8e1ae940cdefa1",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004d.Array1-01.wav": "f55f83cf1f563c460030bf2790849428a102c41f296c401cedfa1be96ab1f2f7",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004d.rttm": "bb9fdfc402391bd2ff88d5a0caef159a0825d18ff85b346d4c28ce7bf1a714b6",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/ES2004d.uem": "b5cb9200c94c5389072508d673945a0d07e80293ab6191767b8cf2aff2ca457d",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003a.Array1-01.wav": "46f81fb403e40a98c1b694c842404c0db24f3a6c67397b247faf0d3f42cf9163",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003a.rttm": "57137f098ee3be9b8d77c9faa4b16e9155e821bdbf21b974dd8771d7e646d185",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003a.uem": "88c25acf7872a0813ec26fc88f5fdc2e6a69eedf4c7c3b66a571b77df669e8fd",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003b.Array1-01.wav": "dea4276863ba77b49d304e28638ae354bcd815e4ebeecf98902ce30782f8ba5a",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003b.rttm": "c728c1b1305a977a5adc32830c8299f1ee6084dee113a7e56f6d9cce540e5b3a",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003b.uem": "ca9efd5a2ab0d66e2c80857da97f001bf764b0594201dde559483fbb86bb56dd",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003c.Array1-01.wav": "b2957066c100051d7835ac50231ec55ad5f35fafb2e2a9340670a0acaefb4173",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003c.rttm": "62e491fd0e4265b74bb114c17d1351de7c907af6582a2efbd4f765211ec44d52",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003c.uem": "7942f2356d7d446e2627ac10db6c980d1ee1d267b9511b27861cd52caed63827",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003d.Array1-01.wav": "16f5463568010ac6c8c71d2d5f9d703b71b200c7748c8b6a5f608118bf8b16d0",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003d.rttm": "dfdc8e4721d13c9e7a63dee29a32d19b534ed3b99cb5abeda6a4185432a07f86",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/TS3003d.uem": "dc61d084174efb98f0c0bceb6e1d7cbc1915cb439f1fc06d73f2e0865dd30584",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002a.Array1-01.wav": "6c0644431679e59adc70129f2ba6c2fb737fa731cf1ffe8a033cd7f0c441170e",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002a.rttm": "a93919ae5f18e476614b7e5a2713c4dc6bba23e95149fba18dbe68602b13ee40",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002a.uem": "3126782a9c64efc2ed2919b8c9e1666a6254b1abedf6279de9512829472244d1",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002b.Array1-01.wav": "e3650cc84250caa0992ac0398f4a3127a8c14ed2c93edc10535245335cc41077",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002b.rttm": "c4e6ef3f9f493d82d14664a9669479aca378de05639e4640f02f8398e2ef714a",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002b.uem": "1564099fe3c8aa91e2208536aa3c7fa6aca7602e5b964e00860472e7d10d55ae",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002c.Array1-01.wav": "5e8b41c7ab6f7dca07c52c354ece85e31a71491a47ef0493407cb89b12a41f60",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002c.rttm": "e595fa5953a923cbd62ffc881bd9725df98a6587bc14730dd279937773953bca",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002c.uem": "d79841d470555dde6f0d17dbb4fb8585ab516bf1aa932228cc42e66652ba3d39",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002d.Array1-01.wav": "7a131dcaaf871a32a0af9ac0c9a21acbf78ed4f2e343d29969a7f4551c966723",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002d.rttm": "f11eeb70b0e1721b5b4b831a891d2b70c0b1a6ad368d0495d73c998335148463",
+    "<REMOTE_ROOT>/autodl-tmp/ami_20261120/ami_rerank_20261122/test_inputs/EN2002d.uem": "7da1bbbd6a68771294df9f6e06eb9588f5ee18442392347eb49bdef34837ca99"
+  },
+  "excluded": [],
+  "protocol_commit": "67c2d539286e89f68952d5dcf83912bd9f01dfae"
+}

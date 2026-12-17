@@ -1,0 +1,7 @@
+{
+  "phase": "validation",
+  "dataset": "ami",
+  "repeats": 3,
+  "manifest": "4c296b91402f699ada610e5cb75d1c80da2f576ca485c1a618c8c347db8d036e",
+  "script": "be70598a697efc9f7e92ea60f9018f494ce7017c1cdff33c2e9979267e0c11a1"
+}
